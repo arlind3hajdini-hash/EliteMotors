@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BMW Car Showcase</title>
+
+    <link rel="stylesheet" href="Car.css">
+</head>
+ <header>
+        <nav class="navbar">
+            <h1 class="logo">Elite Motors | BMW Collection</h1>
+            <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Audi.html">Audi</a></li>
+            <li><a href="Mercedes.html" class="active">Mercedes</a></li>
+            <li><a href="Volkswagen.html">Volkswagen</a></li>
+            <li><a href="index.html#about">About</a></li>
+        </ul>
+    </header>
+
+     <section class="bmwmain">
+        <div class="bmwcontent">
+            <h2>BMW: Born on the Track</h2>
+            <p>
+               Unleash the power of precision. Explore our premium selection of high-performance vehicles.
+            </p>
+
+            <button id="exploreBtn">Go To Cars</button>
+        </div>
+    </section>
+<body>
+
+    <section class="cars">
+
+        <header class="modeli">
+            <h2>BMW 1, 2, 3 & 4 Series</h2>
+        </header>
+        <div class="car-container">
+
+            
+
+            <div class="car-card" id="bmw1Series">
+                <img src="https://parkers-images.bauersecure.com/gallery-image/wp-images/3966/driving-moving-exterior/801x534/bmw-118-017.jpg" alt="BMW 1 Series">
+                <h3>BMW 1 Series Sportback</h3>
+                <p>Price: $32,000</p>
+                <button onclick="showDetails('b1details')">Details</button>
+                    <div class="details" id="b1details" style="display: none;">
+                        <p>PS: 136</p>
+                        <p>CCM3 : 1.5</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 28k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="bmwM135i">
+                <img src="https://parkers-images.bauersecure.com/wp-images/207941/driving-moving-exterior/852x624/bmw_m135i_xdrive_13.jpeg?mode=max&quality=90&scale=down" alt="BMW M135i">
+                <h3>BMW M135i xDrive</h3>
+                <p>Price: $48,000</p>
+                <button onclick="showDetails('bm135details')">Details</button>
+                    <div class="details" id="bm135details" style="display: none;">
+                        <p>PS: 306</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 15k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="bmw2Coupe">
+                <img src="https://th.bing.com/th/id/R.b5f757641083896e6449da51105e285e?rik=9C%2fDsSOTntUCiQ&pid=ImgRaw&r=0" alt="BMW 2 Series Coupe">
+                <h3>BMW 2 Series Coupe</h3>
+                <p>Price: $38,000</p>
+                <button onclick="showDetails('b2cdetails')">Details</button>
+                    <div class="details" id="b2cdetails" style="display: none;">
+                        <p>PS: 184</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 22k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="bmwM240i">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.Cwsj-0DusM5MqgIlIkzbkgHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="BMW M240i">
+                <h3>BMW M240i Coupe</h3>
+                <p>Price: $51,000</p>
+                <button onclick="showDetails('bm240details')">Details</button>
+                    <div class="details" id="bm240details" style="display: none;">
+                        <p>PS: 374</p>
+                        <p>CCM3 : 3.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 12k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="bmwM2">
+                <img src="https://www.completecar.ie/img/galleries/11955/bmw_m2_coupe_red_2023_055.jpg" alt="BMW M2">
+                <h3>BMW M2 Coupe</h3>
+                <p>Price: $65,000</p>
+                <button onclick="showDetails('bm2details')">Details</button>
+                    <div class="details" id="bm2details" style="display: none;">
+                        <p>PS: 460</p>
+                        <p>CCM3 : 3.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 8k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="bmw3Sedan">
+                <img src="https://www.discoverauto.com.au/wp-content/uploads/2023/04/2023-BMW-320i-74-1536x864.jpeg" alt="BMW 3 Series">
+                <h3>BMW 320i Sedan</h3>
+                <p>Price: $43,000</p>
+                <button onclick="showDetails('b3sdetails')">Details</button>
+                    <div class="details" id="b3sdetails" style="display: none;">
+                        <p>PS: 184</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 19k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="bmw3Touring">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.cjWasT3tqgj0td4tS7UlBAHaEe?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="BMW 3 Series Touring">
+                <h3>BMW 330d Touring</h3>
+                <p>Price: $46,000</p>
+                <button onclick="showDetails('b3tdetails')">Details</button>
+                    <div class="details" id="b3tdetails" style="display: none;">
+                        <p>PS: 286</p>
+                        <p>CCM3 : 3.0</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 45k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="bmwM340i">
+                <img src="https://th.bing.com/th/id/R.f9f5abbebc1e2a3bbbebc087470718c1?rik=MndOjDg8tJ4jmw&pid=ImgRaw&r=0" alt="BMW M340i">
+                <h3>BMW M340i xDrive</h3>
+                <p>Price: $59,000</p>
+                <button onclick="showDetails('bm340details')">Details</button>
+                    <div class="details" id="bm340details" style="display: none;">
+                        <p>PS: 374</p>
+                        <p>CCM3 : 3.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 21k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="bmwM3Comp">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.Vjsxiz87qDFejWGfCTEO2wHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="BMW M3">
+                <h3>BMW M3 Competition</h3>
+                <p>Price: $82,000</p>
+                <button onclick="showDetails('bm3cdetails')">Details</button>
+                    <div class="details" id="bm3cdetails" style="display: none;">
+                        <p>PS: 510</p>
+                        <p>CCM3 : 3.0</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 14k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="bmwM3Touring">
+                <img src="https://images.carexpert.com.au/resize/3000/-/app/uploads/2023/07/BMW-M3-Touring-8.jpg" alt="BMW M3 Touring">
+                <h3>BMW M3 Competition Touring</h3>
+                <p>Price: $87,000</p>
+                <button onclick="showDetails('bm3tdetails')">Details</button>
+                    <div class="details" id="bm3tdetails" style="display: none;">
+                        <p>PS: 510</p>
+                        <p>CCM3 : 3.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 9k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="bmw430icoup">
+                <img src="https://hips.hearstapps.com/hmg-prod/images/2025-bmw-m440i-coupe-front-three-quarters-2-65b931cb9a5ad.jpg?crop=0.836xw:0.627xh;0.0992xw,0.200xh&resize=1200:*" alt="BMW 4 Series">
+                <h3>BMW 430i Coupe</h3>Series
+                <p>Price: $49,000</p>
+                <button onclick="showDetails('b4cdetails')">Details</button>
+                    <div class="details" id="b4cdetails" style="display: none;">
+                        <p>PS: 245</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 31k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="bmw4GranCoupe">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.SUX4qUZcqrWXf3qIYqK4bAHaEc?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="BMW 4 Series GC">
+                <h3>BMW 420d Gran Coupe</h3>
+                <p>Price: $47,000</p>
+                <button onclick="showDetails('b4gcdetails')">Details</button>
+                    <div class="details" id="b4gcdetails" style="display: none;">
+                        <p>PS: 190</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 16k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="bmwM4">
+                <img src="https://s3.amazonaws.com/dcmcarimages/car-images/BMW/M4-Competition/672958/WBS33AZ01PCM31025_1.jpg" alt="BMW M4">
+                <h3>BMW M4 Competition</h3>
+                <p>Price: $84,000</p>
+                <button onclick="showDetails('bm4details')">Details</button>
+                    <div class="details" id="bm4details" style="display: none;">
+                        <p>PS: 510</p>
+                        <p>CCM3 : 3.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 11k</p>
+                    </div>
+            </div>
+        </div>
+
+        <header class="modeli">
+            <h2>BMW 5, 7, 8 Series & Classic Z Models</h2>
+        </header>
+        <div class="car-container">
+            <div class="car-card" id="bmw5Sedan">
+            <img src="https://images.drive.com.au/driveau/image/upload/c_fill_pad,f_auto,g_auto,h_540,q_auto:eco,w_960/v1/vehicles/redbook/AUVBMW_2022AELF/S000B58J" alt="BMW 5 Series">
+            <h3>BMW 530d Sedan</h3>
+            <p>Price: $62,000</p>
+            <button onclick="showDetails('b5sdetails')">Details</button>
+                <div class="details" id="b5sdetails" style="display: none;">
+                    <p>PS: 286</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 40k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmw5Touring">
+            <img src="https://cdn-img.automoto.it/images/22209648/3000x/bmw-serie-5-touring-2020-06.jpeg" alt="BMW 5 Series Touring">
+            <h3>BMW 520i Touring</h3>
+            <p>Price: $59,000</p>
+            <button onclick="showDetails('b5tdetails')">Details</button>
+                <div class="details" id="b5tdetails" style="display: none;">
+                    <p>PS: 184</p>
+                    <p>CCM3 : 2.0</p>
+                    <p>Year : 2021</p>
+                    <p>KM: 55k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwM550i">
+            <img src="https://th.bing.com/th/id/R.8685ee57a8b026a6518ff528608a28e8?rik=QqZ90axjD%2b%2fY9g&pid=ImgRaw&r=0" alt="BMW M550i">
+            <h3>BMW M550i V8</h3>
+            <p>Price: $78,000</p>
+            <button onclick="showDetails('bm550details')">Details</button>
+                <div class="details" id="bm550details" style="display: none;">
+                    <p>PS: 530</p>
+                    <p>CCM3 : 4.4</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 32k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwM5">
+            <img src="https://www.topgear.com/sites/default/files/images/news-listicle/items2/2020/11/1d04b115b0e913aced9c25bfbec712ab/p90403633_highres_bmw-m5-competition.jpg?w=1952&h=1098" alt="BMW M5">
+            <h3>BMW M5 Competition</h3>
+            <p>Price: $108,000</p>
+            <button onclick="showDetails('bm5details')">Details</button>
+                <div class="details" id="bm5details" style="display: none;">
+                    <p>PS: 625</p>
+                    <p>CCM3 : 4.4</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 15k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwM5CS">
+            <img src="https://www.hdcarwallpapers.com/download/2022_bmw_m5_cs_5k-3840x2160.jpg" alt="BMW M5 CS">
+            <h3>BMW M5 CS Edition</h3>
+            <p>Price: $145,000</p>
+            <button onclick="showDetails('bm5csdetails')">Details</button>
+                <div class="details" id="bm5csdetails" style="display: none;">
+                    <p>PS: 635</p>
+                    <p>CCM3 : 4.4</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 6k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmw7Series">
+            <img src="https://i.ytimg.com/vi/g8aGEdYzh5s/maxresdefault.jpg" alt="BMW 7 Series">
+            <h3>BMW 740d xDrive</h3>
+            <p>Price: $95,000</p>
+            <button onclick="showDetails('b7details')">Details</button>
+                <div class="details" id="b7details" style="display: none;">
+                    <p>PS: 300</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 14k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmw760i">
+            <img src="https://cdn.bmwblog.com/wp-content/uploads/2022/11/2023-bmw-760i-review-test-drive-08.jpg" alt="BMW 760i">
+            <h3>BMW 760i V8</h3>
+            <p>Price: $115,000</p>
+            <button onclick="showDetails('b760details')">Details</button>
+                <div class="details" id="b760details" style="display: none;">
+                    <p>PS: 544</p>
+                    <p>CCM3 : 4.4</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 8k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmw8Coupe">
+            <img src="https://www.autozonic.com/wp-content/uploads/2023/04/bmw-2-21.png" alt="BMW 8 Series">
+            <h3>BMW 840i Coupe</h3>
+            <p>Price: $89,000</p>
+            <button onclick="showDetails('b8cdetails')">Details</button>
+                <div class="details" id="b8cdetails" style="display: none;">
+                    <p>PS: 333</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 24k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmw8GranCoupe">
+            <img src="https://alle-autos.nl/uploads/2019/09/BMW%208%20Serie%20Gran%20Coup%C3%A9%202.jpg" alt="BMW 8 Series GC">
+            <h3>BMW 840d Gran Coupe</h3>
+            <p>Price: $92,000</p>
+            <button onclick="showDetails('b8gcdetails')">Details</button>
+                <div class="details" id="b8gcdetails" style="display: none;">
+                    <p>PS: 340</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 17k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwM8">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.Cttl3LtzwFiewJiA69nPGwHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="BMW M8">
+            <h3>BMW M8 Competition</h3>
+            <p>Price: $135,000</p>
+            <button onclick="showDetails('bm8details')">Details</button>
+                <div class="details" id="bm8details" style="display: none;">
+                    <p>PS: 625</p>
+                    <p>CCM3 : 4.4</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 10k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwZ4">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.IQa4hLVQ4HCi6BXuoy0VVwHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="BMW Z4">
+            <h3>BMW Z4 sDrive30i</h3>
+            <p>Price: $49,000</p>
+            <button onclick="showDetails('bz4details')">Details</button>
+                <div class="details" id="bz4details" style="display: none;">
+                    <p>PS: 258</p>
+                    <p>CCM3 : 2.0</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 33k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwZ4M40i">
+            <img src="https://www.netcarshow.com/BMW-Z4_M40i_6MT-2025-1280-4d1feebd159e47e3d2da3befc0ba02644d.jpg" alt="BMW Z4 M40i">
+            <h3>BMW Z4 M40i</h3>
+            <p>Price: $61,000</p>
+            <button onclick="showDetails('bz4mdetails')">Details</button>
+                <div class="details" id="bz4mdetails" style="display: none;">
+                    <p>PS: 340</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 14k</p>
+                </div>
+        </div>
+        </div>
+
+         <header class="modeli">
+            <h2>BMW X Series – Luxury SUVs</h2>
+        </header>
+
+        <div class="car-container">
+            <div class="car-card" id="bmwX1">
+            <img src="https://images0.autocasion.com/unsafe/820x/unoauto/08/2267/0f4b0f99ef8870a804720c1369a5426bade9c96b.jpeg?mv=1666016180" alt="BMW X1">
+            <h3>BMW X1 xDrive20d</h3>
+            <p>Price: $39,000</p>
+            <button onclick="showDetails('bx1details')">Details</button>
+                <div class="details" id="bx1details" style="display: none;">
+                    <p>PS: 150</p>
+                    <p>CCM3 : 2.0</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 42k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwX2">
+            <img src="https://th.bing.com/th/id/R.ba0653ee2736cc902cec28c609dff727?rik=Wj5pEZajfWHMcw&pid=ImgRaw&r=0" alt="BMW X2">
+            <h3>BMW X2 sDrive18i</h3>
+            <p>Price: $36,000</p>
+            <button onclick="showDetails('bx2details')">Details</button>
+                <div class="details" id="bx2details" style="display: none;">
+                    <p>PS: 136</p>
+                    <p>CCM3 : 1.5</p>
+                    <p>Year : 2021</p>
+                    <p>KM: 50k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwX3">
+            <img src="https://static.wixstatic.com/media/eb0c13_9c7a0644eb544913a1b7332738e1a0c9~mv2.jpg/v1/fill/w_1000,h_563,al_c,q_85,usm_0.66_1.00_0.01/eb0c13_9c7a0644eb544913a1b7332738e1a0c9~mv2.jpg" alt="BMW X3">
+            <h3>BMW X3 xDrive30i</h3>
+            <p>Price: $49,000</p>
+            <button onclick="showDetails('bx3details')">Details</button>
+                <div class="details" id="bx3details" style="display: none;">
+                    <p>PS: 245</p>
+                    <p>CCM3 : 2.0</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 36k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwX3M">
+            <img src="https://hips.hearstapps.com/hmg-prod/images/2023-bmw-x3-m-competition-111-6491b6e86265b.jpg?crop=0.803xw:0.735xh;0.100xw,0.168xh&resize=980:*" alt="BMW X3 M">
+            <h3>BMW X3 M Competition</h3>
+            <p>Price: $76,000</p>
+                <button onclick="showDetails('bx3mdetails')">Details</button>
+                <div class="details" id="bx3mdetails" style="display: none;">
+                    <p>PS: 510</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 18k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwX4">
+            <img src="https://www.completecar.ie/img/testdrives/11580_large.jpg" alt="BMW X4">
+            <h3>BMW X4 xDrive20d</h3>
+            <p>Price: $52,000</p>
+            <button onclick="showDetails('bx4details')">Details</button>
+                <div class="details" id="bx4details" style="display: none;">
+                    <p>PS: 190</p>
+                    <p>CCM3 : 2.0</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 29k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwX4M">
+            <img src="https://th.bing.com/th/id/R.881be8b5721e6c20e6f59d6dfaee6dfd?rik=XNIkks%2b3Y1bnBw&pid=ImgRaw&r=0" alt="BMW X4 M">
+            <h3>BMW X4 M Competition</h3>
+            <p>Price: $79,000</p>
+            <button onclick="showDetails('bx4mdetails')">Details</button>
+                <div class="details" id="bx4mdetails" style="display: none;">
+                    <p>PS: 510</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 11k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwX5">
+            <img src="https://static.moniteurautomobile.be/imgcontrol/images_tmp/clients/moniteur/c680-d465/content/medias/images/cars/bmw/x5/bmw--x5--2023/bmw--x5--2023-m-2.jpg" alt="BMW X5">
+            <h3>BMW X5 xDrive40d</h3>
+            <p>Price: $74,000</p>
+            <button onclick="showDetails('bx5details')">Details</button>
+                <div class="details" id="bx5details" style="display: none;">
+                    <p>PS: 340</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 25k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwX5M">
+            <img src="https://i.pinimg.com/originals/a0/7f/36/a07f3684bdb5f6e924ea228fb5d327fb.jpg" alt="BMW X5 M">
+            <h3>BMW X5 M V8</h3>
+            <p>Price: $112,000</p>
+            <button onclick="showDetails('bx5mdetails')">Details</button>
+                <div class="details" id="bx5mdetails" style="display: none;">
+                    <p>PS: 625</p>
+                    <p>CCM3 : 4.4</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 14k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwX6">
+            <img src="https://img.pcauto.com/model/images/modelPic/my/2024/06/4372/430476107_1719474376098.jpg" alt="BMW X6">
+            <h3>BMW X6 xDrive40i</h3>
+            <p>Price: $81,000</p>
+            <button onclick="showDetails('bx6details')">Details</button>
+                <div class="details" id="bx6details" style="display: none;">
+                    <p>PS: 381</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 19k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwX6M">
+            <img src="https://cars.carsxa.com/uploads/car/carimage/1216/BMW_X6_M_Competition-9.jpg" alt="BMW X6 M">
+            <h3>BMW X6 M Competition</h3>
+            <p>Price: $118,000</p>
+                <button onclick="showDetails('bx6mdetails')">Details</button>
+                    <div class="details" id="bx6mdetails" style="display: none;">
+                        <p>PS: 625</p>
+                        <p>CCM3 : 4.4</p>
+                        <p>Year : 2024</p>
+                        <p>KM: 5k</p>
+                    </div>
+        </div>
+
+        <div class="car-card" id="bmwX7">
+            <img src="https://images.carexpert.com.au/resize/3000/-/app/uploads/2023/04/2023-BMW-X7-Review-Maric-15.jpg" alt="BMW X7">
+            <h3>BMW X7 xDrive40d</h3>
+            <p>Price: $98,000</p>
+            <button onclick="showDetails('bx7details')">Details</button>
+                <div class="details" id="bx7details" style="display: none;">
+                    <p>PS: 352</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 16k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwX7M60i">
+            <img src="https://www.autoblog.com/.image/NzowMDAwMDAwMDAxMTE3MTc3/uwe_1648.jpg?profile=w2560" alt="BMW X7 M60i">
+            <h3>BMW X7 M60i V8</h3>
+            <p>Price: $122,000</p>
+            <button onclick="showDetails('bx7m60details')">Details</button>
+                <div class="details" id="bx7m60details" style="display: none;">
+                    <p>PS: 530</p>
+                    <p>CCM3 : 4.4</p>
+                    <p>Year : 2024</p>
+                    <p>KM: 4k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwXM">
+            <img src="https://static.moniteurautomobile.be/imgcontrol/images_tmp/clients/moniteur/c680-d465/content/medias/images/test_drives/11000/200/10/bmw-xm-2023-dynamisch-voorkant.jpg" alt="BMW XM">
+            <h3>BMW XM Hybrid V8</h3>
+            <p>Price: $165,000</p>
+            <button onclick="showDetails('bxmdetails')">Details</button>
+                <div class="details" id="bxmdetails" style="display: none;">
+                    <p>PS: 653</p>
+                    <p>CCM3 : 4.4</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 8k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwXMLabel">
+            <img src="https://www.photoscar.fr/wp-content/uploads/2023/04/BMW-XM-Label-Red-2024-02.jpg" alt="BMW XM Label Red">
+            <h3>BMW XM Label Red</h3>
+            <p>Price: $185,000</p>
+            <button onclick="showDetails('bxmlabeldetails')">Details</button>
+                <div class="details" id="bxmlabeldetails" style="display: none;">
+                    <p>PS: 748</p>
+                    <p>CCM3 : 4.4</p>
+                    <p>Year : 2024</p>
+                    <p>KM: 2k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwX5Hybrid">
+            <img src="https://media.autoweek.nl/m/p5byq8zbhxla_800.jpg" alt="BMW X5 Hybrid">
+            <h3>BMW X5 xDrive45e</h3>
+            <p>Price: $76,000</p>
+            <button onclick="showDetails('bx5hdetails')">Details</button>
+                <div class="details" id="bx5hdetails" style="display: none;">
+                    <p>PS: 394</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 42k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwX3Hybrid">
+            <img src="https://www.greencarguide.co.uk/wp-content/uploads/2020/10/BMW-X3-xDrive-30e-PHEV-002-low-res.jpeg" alt="BMW X3 Hybrid">
+            <h3>BMW X3 xDrive30e</h3>
+            <p>Price: $54,000</p>
+            <button onclick="showDetails('bx3hdetails')">Details</button>
+                <div class="details" id="bx3hdetails" style="display: none;">
+                    <p>PS: 292</p>
+                    <p>CCM3 : 2.0</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 31k</p>
+                </div>
+        </div>
+        </div>
+
+        <header class="modeli">
+            <h2>BMW I Electric Series & Classic Models</h2>
+        </header>
+
+        <div class="car-container">
+            <div class="car-card" id="bmwi4">
+            <img src="https://th.bing.com/th/id/R.42b38768745861c3fe7e6610d8048870?rik=M%2b3o2q7MqI4bNQ&pid=ImgRaw&r=0" alt="BMW i4">
+            <h3>BMW i4 eDrive40</h3>
+            <p>Price: $56,000</p>
+            <button onclick="showDetails('bi4details')">Details</button>
+                <div class="details" id="bi4details" style="display: none;">
+                    <p>PS: 340</p>
+                    <p>CCM3 : Electric</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 14k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwi4M50">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.gGDFOq5y7Cc8XaNG3JDYQAHaEo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="BMW i4 M50">
+            <h3>BMW i4 M50</h3>
+            <p>Price: $67,000</p>
+            <button onclick="showDetails('bi4mdetails')">Details</button>
+                <div class="details" id="bi4mdetails" style="display: none;">
+                    <p>PS: 544</p>
+                    <p>CCM3 : Electric</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 19k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwi7">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.fqUUaIsJeS9rAyrrSx1A0wHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="BMW i7">
+            <h3>BMW i7 xDrive60</h3>
+            <p>Price: $120,000</p>
+            <button onclick="showDetails('bi7details')">Details</button>
+                <div class="details" id="bi7details" style="display: none;">
+                    <p>PS: 544</p>
+                    <p>CCM3 : Electric</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 8k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwiX">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.VgVQO0G5WOQT0oEClammiQHaD5?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="BMW iX">
+            <h3>BMW iX xDrive50</h3>
+            <p>Price: $85,000</p>
+            <button onclick="showDetails('bixdetails')">Details</button>
+                <div class="details" id="bixdetails" style="display: none;">
+                    <p>PS: 523</p>
+                    <p>CCM3 : Electric</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 22k</p>
+                </div>
+            </div>
+
+        <div class="car-card" id="bmwiXM60">
+            <img src="https://motorweek.org/wp-content/uploads/2024/10/2024-bmw-ix-m60-2-1920x800.jpg" alt="BMW iX M60">
+            <h3>BMW iX M60</h3>
+            <p>Price: $105,000</p>
+            <button onclick="showDetails('bixm60details')">Details</button>
+                <div class="details" id="bixm60details" style="display: none;">
+                    <p>PS: 619</p>
+                    <p>CCM3 : Electric</p>
+                    <p>Year : 2024</p>
+                    <p>KM: 3k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwiX3">
+            <img src="https://tse3.mm.bing.net/th/id/OIP._pXG9SYVW8-cUIjNmYJl6AHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="BMW iX3">
+            <h3>BMW iX3 Inspiring</h3>
+            <p>Price: $63,000</p>
+            <button onclick="showDetails('bix3details')">Details</button>
+                <div class="details" id="bix3details" style="display: none;">
+                    <p>PS: 286</p>
+                    <p>CCM3 : Electric</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 35k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwiX1">
+            <img src="https://cdn.bmwblog.com/wp-content/uploads/2022/09/2023-bmw-ix1-xdrive30-review-40-830x554.jpg" alt="BMW iX1">
+            <h3>BMW iX1 xDrive30</h3>
+            <p>Price: $48,000</p>
+            <button onclick="showDetails('bix1details')">Details</button>
+                <div class="details" id="bix1details" style="display: none;">
+                    <p>PS: 313</p>
+                    <p>CCM3 : Electric</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 12k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwM4CSL">
+            <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?q=80&w=400" alt="BMW M4 CSL">
+            <h3>BMW M4 CSL</h3>
+            <p>Price: $140,000</p>
+            <button onclick="showDetails('bm4csldetails')">Details</button>
+                <div class="details" id="bm4csldetails" style="display: none;">
+                    <p>PS: 550</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 3k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwM8GC">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.I9sOqRwsclOIdqDJwGbpiAHaDt?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="BMW M8 GC">
+            <h3>BMW M8 Gran Coupe</h3>
+            <p>Price: $138,000</p>
+            <button onclick="showDetails('bm8gcdetails')">Details</button>
+                <div class="details" id="bm8gcdetails" style="display: none;">
+                    <p>PS: 625</p>
+                    <p>CCM3 : 4.4</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 12k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmw330e">
+            <img src="https://images.drive.com.au/driveau/image/upload/c_fill,f_auto,g_auto,h_675,q_auto:eco,w_1200/cms/uploads/ifqj6xxoyyg3e5qwiw03" alt="BMW 330e">
+            <h3>BMW 330e Hybrid</h3>
+            <p>Price: $45,000</p>
+            <button onclick="showDetails('b330edetails')">Details</button>
+                <div class="details" id="b330edetails" style="display: none;">
+                    <p>PS: 292</p>
+                    <p>CCM3 : 2.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 15k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmw5F10">
+            <img src="https://www.njuskalo.hr/image-w920x690/auti/bmw-f10-520d-lci-11-2014-140kw-automatik-f1-siber-soft-close-virtual-slika-258808237.jpg" alt="BMW F10">
+            <h3>BMW 520d F10</h3>
+            <p>Price: $15,000</p>
+            <button onclick="showDetails('bf10details')">Details</button>
+                <div class="details" id="bf10details" style="display: none;">
+                    <p>PS: 184</p>
+                    <p>CCM3 : 2.0</p>
+                    <p>Year : 2014</p>
+                    <p>KM: 195k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmw3E90">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.mPxxX-KjFQSOXk_YgUxXPwHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="BMW E90">
+            <h3>BMW 320d E90</h3>
+            <p>Price: $7,500</p>
+            <button onclick="showDetails('be90details')">Details</button>
+                <div class="details" id="be90details" style="display: none;">
+                    <p>PS: 177</p>
+                    <p>CCM3 : 2.0</p>
+                    <p>Year : 2010</p>
+                    <p>KM: 240k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmw5G30">
+            <img src="https://th.bing.com/th/id/R.1d1d600221728e97999cf4fed76b7f71?rik=u4LQgmsYF137Ig&riu=http%3a%2f%2fgtspirit.com%2fwp-content%2fuploads%2f2016%2f10%2f2017-BMW-G30-530d-3.jpg&ehk=zNRGqNT9GxJWDJV9wk3bbUGwlh7I2O8xTZ13fpwxuhM%3d&risl=&pid=ImgRaw&r=0" alt="BMW G30">
+            <h3>BMW 530d G30</h3>
+            <p>Price: $29,000</p>
+            <button onclick="showDetails('bg30details')">Details</button>
+                <div class="details" id="bg30details" style="display: none;">
+                    <p>PS: 265</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2018</p>
+                    <p>KM: 135k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwX5E70">
+            <img src="https://th.bing.com/th/id/R.5869ba1a15ce50792c42f2d4a34053cc?rik=ygXO3lGlgmZ4zQ&pid=ImgRaw&r=0" alt="BMW X5 E70">
+            <h3>BMW X5 3.0d E70</h3>
+            <p>Price: $13,500</p>
+            <button onclick="showDetails('be70details')">Details</button>
+                <div class="details" id="be70details" style="display: none;">
+                    <p>PS: 245</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2012</p>
+                    <p>KM: 210k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="bmwM3E92">
+            <img src="https://collectingcars.imgix.net/002295/cover.jpg?max-w=1024&fit=fillmax&crop=edges&auto=format,compress&cs=srgb&q=85" alt="BMW M3 E92">
+            <h3>BMW M3 E92 V8</h3>
+            <p>Price: $42,000</p>
+            <button onclick="showDetails('be92details')">Details</button>
+                <div class="details" id="be92details" style="display: none;">
+                    <p>PS: 420</p>
+                    <p>CCM3 : 4.0</p>
+                    <p>Year : 2011</p>
+                    <p>KM: 115k</p>
+                </div>
+        </div>
+        </div>
+
+
+
+
+    </section>
+
+    <script src="Car.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,852 @@
+    <!DOCTYPE html>
+
+
+   <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Car.css">
+    <title>Audi Car Showcase</title>
+    </head>
+     <header>
+        <nav class="navbar">
+            <h1 class="logo">Elite Motors | Audi Collection</h1>
+         <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Mercedes.html">Mercedes</a></li>
+            <li><a href="BMW.html">BMW</a></li>
+            <li><a href="Volkswagen.html">Volkswagen</a></li>
+            <li><a href="index#about.html">About</a></li>
+        </ul>
+</nav>
+    </header>
+
+     <section class="audimain">
+        <div class="audicontent">
+            <h2>Audi: Pure Performance</h2>
+            <p>
+                Experience the perfect fusion of luxury, cutting-edge technology, and raw power
+            </p>
+
+            <button id="exploreBtn">Go To Cars</button>
+        </div>
+    </section>
+
+
+    <body>
+         
+         <section class="cars" id="cars">
+
+            <header class="modeli">
+                <h2>A Series</h2>
+            </header>
+        <div class="car-container">
+
+            <div class="car-card" id="audiA1">
+                <img src="https://wallpapercave.com/wp/wp11526671.jpg" alt="Audi A1">
+                <h3>Audi A1 Sportback</h3>
+                <p>Price: $25,000</p>
+                <button onclick="showDetails('a1details')">Details</button>
+                     <div class="details" id="a1details" style="display: none;">
+                        <p>PS: 110</p>
+                        <p>CCM3 : 1.0</p>
+                        <p>Year : 2022</p>
+                         <p>KM: 20k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="audiA3">
+                <img src="https://www.autozonic.com/wp-content/uploads/2023/04/audi-s3-long-termer-4_644d977b72906.jpg" alt="Audi A3">
+                <h3>Audi A3 Sportback</h3>
+                <p>Price: $35,000</p>
+                <button onclick="showDetails('a3details')">Details</button>
+                    <div class="details" id="a3details" style="display: none;">
+                        <p>PS: 150</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2021</p>
+                        <p>KM: 45k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="audiA3Sedan">
+                <img src="https://images2.alphacoders.com/120/thumb-1920-1209529.jpg" alt="Audi A3 Sedan">
+                <h3>Audi A3 Sedan</h3>
+                <p>Price: $37,000</p>
+                <button onclick="showDetails('a3sdetails')">Details</button>
+                    <div class="details" id="a3sdetails" style="display: none;">
+                        <p>PS: 150</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 15k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="audiA4">
+                <img src="https://static0.carbuzzimages.com/wordpress/wp-content/uploads/gallery-images/original/773000/100/773117.jpg" alt="Audi A4">
+                <h3>Audi A4 Sedan</h3>
+                <p>Price: $41,000</p>
+                <button onclick="showDetails('a4details')">Details</button>
+                    <div class="details" id="a4details" style="display: none;">
+                        <p>PS: 204</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 8k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="audiA4Avant">
+                <img src="https://derivates.kicker.de/image/upload/c_crop%2Cx_768%2Cy_630%2Cw_2181%2Ch_1227/w_1200%2Cq_auto/v1/2024/04/12/3f2be156-1ca0-4d99-80df-c772caccc771.jpeg" alt="Audi A4 Avant">
+                <h3>Audi A4 Avant</h3>
+                <p>Price: $43,000</p>
+                <button onclick="showDetails('a4adetails')">Details</button>
+                    <div class="details" id="a4adetails" style="display: none;">
+                        <p>PS: 190</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 34k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="audiA4Allroad">
+                <img src="https://www.autozonic.com/wp-content/uploads/2023/04/audi-2-2.png" alt="Audi A4 Allroad">
+                <h3>Audi A4 Allroad</h3>
+                <p>Price: $46,000</p>
+                <button onclick="showDetails('a4alldetails')">Details</button>
+                    <div class="details" id="a4alldetails" style="display: none;">
+                        <p>PS: 265</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 30k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="audiA5Coupe">
+                <img src="https://editorial.pxcrush.net/carsales/general/editorial/Audi-RS5-2017-3028.jpg" alt="Audi A5 Coupe">
+                <h3>Audi A5 Coupe</h3>
+                <p>Price: $45,000</p>
+                <button onclick="showDetails('a5cdetails')">Details</button>
+                    <div class="details" id="a5cdetails" style="display: none;">
+                        <p>PS: 204</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 22k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="audiA5Sportback">
+                <img src="https://th.bing.com/th/id/OIP.Ep35-HH-P02H7-BVUJrPUgHaDs?w=316&h=174&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Audi A5 Sportback">
+                <h3>Audi A5 Sportback</h3>
+                <p>Price: $47,000</p>
+                <button onclick="showDetails('a5sbdetails')">Details</button>
+                    <div class="details" id="a5sbdetails" style="display: none;">
+                        <p>PS: 265</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 14k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="audiA5Cabrio">
+                <img src="https://images.carexpert.com.au/crop/1200/630/app/uploads/2021/04/2021-audi-a5-cabriolet-45-tfsi-review-HERO.jpg" alt="Audi A5 Cabriolet">
+                <h3>Audi A5 Cabriolet</h3>
+                <p>Price: $53,000</p>
+                <button onclick="showDetails('a5cabdetails')">Details</button>
+                    <div class="details" id="a5cabdetails" style="display: none;">
+                        <p>PS: 204</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2021</p>
+                        <p>KM: 41k</p>
+                    </div>
+            </div>
+
+        <div class="car-card" id="audiA6">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.15DXY4qBr6DjRLWi9sGGAgHaEo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Audi A6">
+            <h3>Audi A6 Limousine</h3>
+            <p>Price: $57,000</p>
+            <button onclick="showDetails('a6details')">Details</button>
+                <div class="details" id="a6details" style="display: none;">
+                    <p>PS: 245</p>
+                    <p>CCM3 : 2.0</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 40k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiA6Avant">
+            <img src="https://media.autoweek.nl/m/3zqy1jhbkzd8_800.jpg" alt="Audi A6 Avant">
+            <h3>Audi A6 Avant</h3>
+            <p>Price: $60,000</p>
+            <button onclick="showDetails('a6adetails')">Details</button>
+                <div class="details" id="a6adetails" style="display: none;">
+                    <p>PS: 286</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2021</p>
+                    <p>KM: 62k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiA6Allroad">
+            <img src="https://www.thetorquereport.com/wp-content/uploads/2022/08/2022-Audi-Allroad-Review-001.jpeg" alt="Audi A6 Allroad">
+            <h3>Audi A6 Allroad</h3>
+            <p>Price: $67,000</p>
+            <button onclick="showDetails('a6alldetails')">Details</button>
+                <div class="details" id="a6alldetails" style="display: none;">
+                    <p>PS: 231</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 48k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiA7">
+            <img src="https://paultan.org/image/2022/07/2022-Audi-A7-Malaysia_brochure-e1659066530251.jpg" alt="Audi A7">
+            <h3>Audi A7 Sportback</h3>
+            <p>Price: $72,000</p>
+            <button onclick="showDetails('a7details')">Details</button>
+                <div class="details" id="a7details" style="display: none;">
+                    <p>PS: 286</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 28k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiA8L">
+            <img src="https://hips.hearstapps.com/hmg-prod/images/a218141-medium-1635867809.jpg?crop=0.795xw:0.595xh;0.106xw,0.257xh&resize=1200:*" alt="Audi A8 L">
+            <h3>Audi A8 L</h3>
+            <p>Price: $98,000</p>
+            <button onclick="showDetails('a8ldetails')">Details</button>
+            <div class="details" id="a8ldetails" style="display: none;">
+                <p>PS: 286</p>
+                <p>CCM3 : 3.0</p>
+                <p>Year : 2022</p>
+                <p>KM: 35k</p>
+            </div>
+        </div>
+        </div>
+
+        <header class="modeli">
+            <h2>S & RS Series</h2>
+        </header>
+        <div class="car-container">
+
+        <div class="car-card" id="audiS3">
+            <img src="https://richmonds.com.au/wp-content/uploads/2020/06/Audi-S3-Sedan-black-4.jpg" alt="Audi S3">
+            <h3>Audi S3 Sedan</h3>
+            <p>Price: $48,000</p>
+            <button onclick="showDetails('s3details')">Details</button>
+                <div class="details" id="s3details" style="display: none;">
+                    <p>PS: 310</p>
+                    <p>CCM3 : 2.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 15k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiRS3">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgLbi6DZ-bzzake50aQW04jW2c4SRjhg6t7HFc_E5lpm4M6frvAoiQhhLRab0cJcAP9eHNJNYKF-4UpuJiTlnRnE1DADm_te6vN3hFxKDWGz2wCzvcANhffmva0MnXo216KczmXTaasBIL0EAZz1_yKDwu4RLlgjbPxpKuKMwiFpArKLecmZMXl0HPyLy8K/s2560/Audi-RS3-Sportback-2025%20(21).jpg" alt="Audi RS3">
+            <h3>Audi RS3 Sportback</h3>
+            <p>Price: $65,000</p>
+            <button onclick="showDetails('rs3details')">Details</button>
+                <div class="details" id="rs3details" style="display: none;">
+                    <p>PS: 400</p>
+                    <p>CCM3 : 2.5</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 18k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiS4">
+            <img src="https://images.carexpert.com.au/crop/1200/630/app/uploads/2021/02/2021-audi-s4-avant-review-5-HERO.jpg" alt="Audi S4">
+            <h3>Audi S4 Avant</h3>
+            <p>Price: $55,000</p>
+            <button onclick="showDetails('s4details')">Details</button>
+                <div class="details" id="s4details" style="display: none;">
+                    <p>PS: 341</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2021</p>
+                    <p>KM: 55k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiRS4">
+            <img src="https://car-images.bauersecure.com/pagefiles/93085/1752x1168/audi_rs4_avant_03.jpg?mode=max&quality=90&scale=down" alt="Audi RS4">
+            <h3>Audi RS4 Avant</h3>
+            <p>Price: $85,000</p>
+            <button onclick="showDetails('rs4details')">Details</button>
+                <div class="details" id="rs4details" style="display: none;">
+                    <p>PS: 450</p>
+                    <p>CCM3 : 2.9</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 31k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiS5">
+            <img src="https://www.platinumautohaus.com/imagetag/15287/8/l/Used-2022-Audi-S5-Sportback-30T-quattro-Premium.jpg" alt="Audi S5">
+            <h3>Audi S5 Sportback</h3>
+            <p>Price: $60,000</p>
+            <button onclick="showDetails('s5details')">Details</button>
+                <div class="details" id="s5details" style="display: none;">
+                    <p>PS: 341</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 26k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiRS5">
+            <img src="https://editorial.pxcrush.net/carsales/general/editorial/audi-rs5-competition-coupe-28469.jpg?width=1024&height=683" alt="Audi RS5">
+            <h3>Audi RS5 Coupe</h3>
+            <p>Price: $78,000</p>
+            <button onclick="showDetails('rs5details')">Details</button>
+                <div class="details" id="rs5details" style="display: none;">
+                    <p>PS: 450</p>
+                    <p>CCM3 : 2.9</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 19k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiS6">
+            <img src=https://hips.hearstapps.com/hmg-prod/images/2023-audi-s6-design-edition-103-1652282630.jpg?crop=0.550xw:0.413xh;0.127xw,0.347xh&resize=1200:*" alt="Audi S6">
+            <h3>Audi S6 TDI</h3>
+            <p>Price: $80,000</p>
+            <button onclick="showDetails('s6details')">Details</button>
+                <div class="details" id="s6details" style="display: none;">
+                    <p>PS: 344</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 11k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiRS6">
+            <img src="https://www.topcarrating.com/audi-3/2023-audi-rs6-avant-performance-c8.jpg" alt="Audi RS6">
+            <h3>Audi RS6 Avant C8</h3>
+            <p>Price: $125,000</p>
+            <button onclick="showDetails('rs6details')">Details</button>
+                <div class="details" id="rs6details" style="display: none;">
+                    <p>PS: 600</p>
+                    <p>CCM3 : 4.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 5k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiRS6Perf">
+            <img src="https://cdn.motor1.com/images/mgl/KbB0GM/s1/2024-audi-rs6-avant-performance-first-drive-review.jpg" alt="Audi RS6 Performance">
+            <h3>Audi RS6 Performance</h3>
+            <p>Price: $140,000</p>
+            <button onclick="showDetails('rs6pdetails')">Details</button>
+                <div class="details" id="rs6pdetails" style="display: none;">
+                    <p>PS: 630</p>
+                    <p>CCM3 : 4.0</p>
+                    <p>Year : 2024</p>
+                    <p>KM: 2k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiS7">
+            <img src="https://uploads.audi-mediacenter.com/system/production/media/77941/images/374fc8d3496340b1239efbcc2d65331fb1b06a3c/A195856_web_2880.jpg?1745852279" alt="Audi S7">
+            <h3>Audi S7 Sportback</h3>
+            <p>Price: $90,000</p>
+            <button onclick="showDetails('s7details')">Details</button>
+                <div class="details" id="s7details" style="display: none;">
+                    <p>PS: 344</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 10k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiRS7">
+            <img src="https://www.topgear.com/sites/default/files/2023/07/ABT_RS7_LE%20(1).jpg" alt="Audi RS7">
+            <h3>Audi RS7 Sportback</h3>
+            <p>Price: $130,000</p>
+            <button onclick="showDetails('rs7details')">Details</button>
+                <div class="details" id="rs7details" style="display: none;">
+                    <p>PS: 600</p>
+                    <p>CCM3 : 4.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 8k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiS8">
+            <img src="https://media.ed.edmunds-media.com/audi/s8/2022/oem/2022_audi_s8_sedan_base_fq_oem_1_600.jpg" alt="Audi S8">
+            <h3>Audi S8 V8</h3>
+            <p>Price: $120,000</p>
+            <button onclick="showDetails('s8details')">Details</button>
+                <div class="details" id="s8details" style="display: none;">
+                    <p>PS: 571</p>
+                    <p>CCM3 : 4.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 9k</p>
+                </div>
+        </div>
+        </div>
+
+<header class="modeli">
+    <h2>Q Series</h2>
+</header>
+
+        <div class="car-container">
+        <div class="car-card" id="audiSQ2">
+            <img src="https://images.carexpert.com.au/resize/3000/-/app/uploads/2021/10/2022-Audi-SQ2-1.jpeg" alt="Audi SQ2">
+            <h3>Audi SQ2</h3>
+            <p>Price: $42,000</p>
+            <button onclick="showDetails('sq2details')">Details</button>
+                <div class="details" id="sq2details" style="display: none;">
+                    <p>PS: 300</p>
+                    <p>CCM3 : 2.0</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 24k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiQ2">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.F5uCuZVt0O99ZrjdOEH3XgHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Audi Q2">
+            <h3>Audi Q2 SUV</h3>
+            <p>Price: $28,000</p>
+            <button onclick="showDetails('q2details')">Details</button>
+                <div class="details" id="q2details" style="display: none;">
+                    <p>PS: 150</p>
+                    <p>CCM3 : 1.5</p>
+                    <p>Year : 2021</p>
+                    <p>KM: 50k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiQ3">
+            <img src="https://www.rushlane.com/wp-content/uploads/2022/01/2022-audi-q3-india-launch-price-specs-2-1068x601.jpg" alt="Audi Q3">
+            <h3>Audi Q3 SUV</h3>
+            <p>Price: $39,000</p>
+            <button onclick="showDetails('q3details')">Details</button>
+                <div class="details" id="q3details" style="display: none;">
+                    <p>PS: 150</p>
+                    <p>CCM3 : 2.0</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 33k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiQ3SB">
+            <img src="https://i.ytimg.com/vi/5X3ajbmJjrg/maxresdefault.jpg" alt="Audi Q3 Sportback">
+            <h3>Audi Q3 Sportback</h3>
+            <p>Price: $42,000</p>
+            <button onclick="showDetails('q3sbdetails')">Details</button>
+                <div class="details" id="q3sbdetails" style="display: none;">
+                    <p>PS: 200</p>
+                    <p>CCM3 : 2.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 15k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiRSQ3">
+            <img src="https://uploads.audi-mediacenter.com/system/production/media/85249/images/efb5dc411f05deaf3f278c55b80e97e27f236399/A1913122_web_2880.jpg?1750085332" alt="Audi RS Q3">
+            <h3>Audi RS Q3</h3>
+            <p>Price: $68,000</p>
+            <button onclick="showDetails('rsq3details')">Details</button>
+                <div class="details" id="rsq3details" style="display: none;">
+                    <p>PS: 400</p>
+                    <p>CCM3 : 2.5</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 20k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiQ5">
+            <img src="https://www.irishtimes.com/resizer/v2/QMR3HUG3LJCUHJXDOQCTVPGEZM.jpg?auth=e8eb9935ff7895b585d443f8c8f5487dd0de1b3176f09cb190ecb0a9465d7c23&smart=true&width=1024&height=683" alt="Audi Q5">
+            <h3>Audi Q5 SUV</h3>
+            <p>Price: $48,000</p>
+                <button onclick="showDetails('q5details')">Details</button>
+                    <div class="details" id="q5details" style="display: none;">
+                        <p>PS: 204</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 42k</p>
+                    </div>
+        </div>
+
+        <div class="car-card" id="audiQ5SB">
+            <img src="https://media.ed.edmunds-media.com/audi/q5-sportback/2022/oem/2022_audi_q5-sportback_4dr-suv_prestige-s-line_fq_oem_1_1280.jpg" alt="Audi Q5 Sportback">
+            <h3>Audi Q5 Sportback</h3>
+            <p>Price: $53,000</p>
+            <button onclick="showDetails('q5sbdetails')">Details</button>
+                <div class="details" id="q5sbdetails" style="display: none;">
+                    <p>PS: 265</p>
+                    <p>CCM3 : 2.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 19k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiSQ5">
+            <img src="https://carsales.pxcrush.net/carsales/cars/dealer/8cv2qz47ws8vka3o5u8ze1t3s.jpg?pxc_format=jpeg&pxc_method=crop&pxc_size=1200,630" alt="Audi SQ5">
+            <h3>Audi SQ5 TDI</h3>
+            <p>Price: $70,000</p>
+            <button onclick="showDetails('sq5details')">Details</button>
+                <div class="details" id="sq5details" style="display: none;">
+                    <p>PS: 341</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 17k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiQ7">
+            <img src="https://www.autonocion.com/wp-content/uploads/2023/10/Prueba-Audi-Q7-50-TDI-quattro-tiptronic-7-plazas-2023-22-1536x1023.jpg" alt="Audi Q7">
+            <h3>Audi Q7 V6 TDI</h3>
+            <p>Price: $70,000</p>
+            <button onclick="showDetails('q7details')">Details</button>
+                <div class="details" id="q7details" style="display: none;">
+                    <p>PS: 286</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 55k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiSQ7">
+            <img src="https://drivingenthusiast.com.au/wp-content/uploads/2023/08/2023-Audi-SQ7-TFSI-back.jpg" alt="Audi SQ7">
+            <h3>Audi SQ7 TFSI</h3>
+            <p>Price: $95,000</p>
+            <button onclick="showDetails('sq7details')">Details</button>
+                <div class="details" id="sq7details" style="display: none;">
+                    <p>PS: 507</p>
+                    <p>CCM3 : 4.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 12k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiQ8">
+            <img src="https://www.motortrend.com/uploads/2022/09/2023-Audi-RS-Q8-PVOTY22-24.jpg" alt="Audi Q8">
+            <h3>Audi Q8 SUV</h3>
+            <p>Price: $82,000</p>
+            <button onclick="showDetails('q8details')">Details</button>
+                <div class="details" id="q8details" style="display: none;">
+                    <p>PS: 286</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 14k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiSQ8">
+            <img src="https://drivingenthusiast.com.au/wp-content/uploads/2023/10/2023-Audi-SQ8-rear.jpg" alt="Audi SQ8">
+            <h3>Audi SQ8</h3>
+            <p>Price: $110,000</p>
+            <button onclick="showDetails('sq8details')">Details</button>
+                <div class="details" id="sq8details" style="display: none;">
+                    <p>PS: 507</p>
+                    <p>CCM3 : 4.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 8k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiRSQ8">
+            <img src="https://th.bing.com/th/id/R.47b7d8180745a68a7c298d8cecd9c236?rik=sqvJwTC8YZR70w&pid=ImgRaw&r=0" alt="Audi RS Q8">
+            <h3>Audi RS Q8</h3>
+            <p>Price: $145,000</p>
+            <button onclick="showDetails('rsq8details')">Details</button>
+                <div class="details" id="rsq8details" style="display: none;">
+                    <p>PS: 600</p>
+                    <p>CCM3 : 4.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 6k</p>
+                </div>
+            </div>
+
+        <div class="car-card" id="audiQ7Hybrid">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.DCxylgGWgSQlJTrmEjvcHwHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Audi Q7 Hybrid">
+            <h3>Audi Q7 TFSIe</h3>
+            <p>Price: $85,000</p>
+            <button onclick="showDetails('q7hdetails')">Details</button>
+                <div class="details" id="q7hdetails" style="display: none;">
+                    <p>PS: 381</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 25k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiQ5Hybrid">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKEP98ta1N6THTbZbmWi-QLMO9hCI4t-wxYQhXRLdL4Sqp8DgqPOjN6Ld2d6rYm6zempdMLkgM6eiLKC1dmnKsA3fZL1AQPuyXypPCkHBmCJK9kkoo0GvOifDMmk0bGPD3A0H8vrZAijcQxeEHX8VlDlvwNBCWvHrT3BI-cswOcCTzkQPL29R-oAEBMw/s2560/Q5%20Sportback%20TFSI%20e%20(37).jpg" alt="Audi Q5 Hybrid">
+            <h3>Audi Q5 TFSIe</h3>
+            <p>Price: $58,000</p>
+            <button onclick="showDetails('q5hdetails')">Details</button>
+                <div class="details" id="q5hdetails" style="display: none;">
+                    <p>PS: 299</p>
+                    <p>CCM3 : 2.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 12k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiQ4Etron">
+            <img src="https://car-images.bauersecure.com/pagefiles/96142/q4etronsportback_054.jpg" alt="Audi Q4 e-tron">
+            <h3>Audi Q4 e-tron</h3>
+            <p>Price: $52,000</p>
+            <button onclick="showDetails('q4edetails')">Details</button>
+                <div class="details" id="q4edetails" style="display: none;">
+                    <p>PS: 204</p>
+                    <p>CCM3 : Electric</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 10k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiQ6Etron">
+            <img src="https://images.carexpert.com.au/crop/1600/1067/app/uploads/2024/10/audi-q6-sportback-e-tron-12.jpg" alt="Audi Q6 e-tron">
+            <h3>Audi Q6 e-tron</h3>
+            <p>Price: $75,000</p>
+            <button onclick="showDetails('q6edetails')">Details</button>
+                <div class="details" id="q6edetails" style="display: none;">
+                    <p>PS: 387</p>
+                    <p>CCM3 : Electric</p>
+                    <p>Year : 2024</p>
+                    <p>KM: 1k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiQ8Etron">
+            <img src="https://images.cars.com/cldstatic/wp-content/uploads/audi-q8-etron-2024-exterior-oem-06.jpg" alt="Audi Q8 e-tron">
+            <h3>Audi Q8 e-tron</h3>
+            <p>Price: $80,000</p>
+            <button onclick="showDetails('q8edetails')">Details</button>
+                <div class="details" id="q8edetails" style="display: none;">
+                    <p>PS: 340</p>
+                    <p>CCM3 : Electric</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 9k</p>
+                </div>
+        </div>
+        </div>
+
+<header class="modeli">
+    <h2>Audi e-tron & Audi TT & R8</h2>
+</header>
+
+        <div class="car-container">
+
+        <div class="car-card" id="audietronGT">
+            <img src="https://car-images.bauersecure.com/wp-images/197037/091-audi-e-tron-gt-review-front-silver-s.jpg" alt="Audi e-tron GT">
+            <h3>Audi e-tron GT</h3>
+            <p>Price: $105,000</p>
+            <button onclick="showDetails('etgtdetails')">Details</button>
+                <div class="details" id="etgtdetails" style="display: none;">
+                    <p>PS: 476</p>
+                    <p>CCM3 : Electric</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 7k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiRSetronGT">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.jPtsQEjPgfCIJavW2AuysAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Audi RS e-tron GT">
+            <h3>Audi RS e-tron GT</h3>
+            <p>Price: $140,000</p>
+            <button onclick="showDetails('rsetgtdetails')">Details</button>
+                <div class="details" id="rsetgtdetails" style="display: none;">
+                    <p>PS: 646</p>
+                    <p>CCM3 : Electric</p>
+                    <p>Year : 2024</p>
+                    <p>KM: 3k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiTTCoupe">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.CGmytDyXmkby0uLn2pXLOAHaE6?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Audi TT Coupe">
+            <h3>Audi TT Coupe</h3>
+            <p>Price: $38,000</p>
+            <button onclick="showDetails('ttcdetails')">Details</button>
+                <div class="details" id="ttcdetails" style="display: none;">
+                    <p>PS: 197</p>
+                    <p>CCM3 : 2.0</p>
+                    <p>Year : 2021</p>
+                    <p>KM: 40k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiTTRS">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.6P4JLcFYxvbftF9rsJxGowHaEL?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Audi TT RS">
+            <h3>Audi TT RS</h3>
+            <p>Price: $72,000</p>
+            <button onclick="showDetails('ttrsdetails')">Details</button>
+                <div class="details" id="ttrsdetails" style="display: none;">
+                    <p>PS: 400</p>
+                    <p>CCM3 : 2.5</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 12k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiR8V10">
+            <img src="https://www.autotrader.com/wp-content/uploads/2022/01/2022-audi-r8-v10-performance-coupe-rwd-front-left.jpg" alt="Audi R8 V10">
+            <h3>Audi R8 V10</h3>
+            <p>Price: $160,000</p>
+            <button onclick="showDetails('r8v10details')">Details</button>
+                <div class="details" id="r8v10details" style="display: none;">
+                    <p>PS: 620</p>
+                    <p>CCM3 : 5.2</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 11k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiR8Spyder">
+            <img src="https://static0.carbuzzimages.com/wordpress/wp-content/uploads/gallery-images/original/1112000/400/1112491.jpg" alt="Audi R8 Spyder">
+            <h3>Audi R8 Spyder</h3>
+            <p>Price: $175,000</p>
+            <button onclick="showDetails('r8spydetails')">Details</button>
+                <div class="details" id="r8spydetails" style="display: none;">
+                    <p>PS: 620</p>
+                    <p>CCM3 : 5.2</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 4k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiS5Coupe">
+            <img src="https://media.ed.edmunds-media.com/audi/s5/2022/oem/2022_audi_s5_coupe_prestige_rq_oem_3_815.jpg" alt="Audi S5 Coupe">
+            <h3>Audi S5 Coupe</h3>
+            <p>Price: $59,000</p>
+            <button onclick="showDetails('s5cdetails')">Details</button>
+                <div class="details" id="s5cdetails" style="display: none;">
+                    <p>PS: 341</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 18k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiSQ8Etron">
+            <img src="https://smartcdn.gprod.postmedia.digital/driving/wp-content/uploads/2023/11/2024-Audi-SQ8-20.jpg" alt="Audi SQ8 e-tron">
+            <h3>Audi SQ8 e-tron</h3>
+            <p>Price: $98,000</p>
+            <button onclick="showDetails('sq8edetails')">Details</button>
+                <div class="details" id="sq8edetails" style="display: none;">
+                    <p>PS: 503</p>
+                    <p>CCM3 : Electric</p>
+                    <p>Year : 2024</p>
+                    <p>KM: 1k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiA6Hybrid">
+            <img src="https://s1.cdn.autoevolution.com/images/news/gallery/facelifted-2023-audi-a6-drops-the-fake-skin-in-a-fake-way-can-you-tell-what-s-new_2.jpg" alt="Audi A6 Hybrid">
+            <h3>Audi A6 TFSIe</h3>
+            <p>Price: $65,000</p>
+            <button onclick="showDetails('a6hdetails')">Details</button>
+                <div class="details" id="a6hdetails" style="display: none;">
+                    <p>PS: 299</p>
+                    <p>CCM3 : 2.0</p>
+                    <p>Year : 2023</p>
+                    <p>KM: 15k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiA3Cabrio">
+            <img src="https://s1.cdn.autoevolution.com/images/news/gallery/2020-audi-a3-cabriolet-accurately-rendered-looks-just-right_23.jpg" alt="Audi A3 Cabriolet">
+            <h3>Audi A3 Cabriolet</h3>
+            <p>Price: $32,000</p>
+            <button onclick="showDetails('a3cabdetails')">Details</button>
+                <div class="details" id="a3cabdetails" style="display: none;">
+                    <p>PS: 150</p>
+                    <p>CCM3 : 1.5</p>
+                    <p>Year : 2020</p>
+                    <p>KM: 52k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiS1">
+            <img src="https://autos.yahoo.com.tw/y/r/w1200/iw/MMT/car/04993ae74f5620cef101e9c78cba6cc5_1200.jpg" alt="Audi S1">
+            <h3>Audi S1 Sportback</h3>
+            <p>Price: $29,000</p>
+            <button onclick="showDetails('s1details')">Details</button>
+                <div class="details" id="s1details" style="display: none;">
+                    <p>PS: 231</p>
+                    <p>CCM3 : 2.0</p>
+                    <p>Year : 2018</p>
+                    <p>KM: 74k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiS4Sedan">
+            <img src="https://media.ed.edmunds-media.com/audi/s4/2022/oem/2022_audi_s4_sedan_prestige_rq_oem_1_815.jpg" alt="Audi S4 Sedan">
+            <h3>Audi S4 Sedan</h3>
+            <p>Price: $53,000</p>
+            <button onclick="showDetails('s4sdetails')">Details</button>
+                <div class="details" id="s4sdetails" style="display: none;">
+                    <p>PS: 341</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 21k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiRSQ8Sig">
+            <img src="https://spots.ag/2024/04/25/thumbs/audi-abt-rs-q8-signature-edition-c297625042024214334_1.jpg?1714074222" alt="Audi RS Q8 Edition">
+            <h3>Audi RS Q8 Signature</h3>
+            <p>Price: $165,000</p>
+            <button onclick="showDetails('rsq8sdetails')">Details</button>
+            <div class="details" id="rsq8sdetails" style="display: none;">
+                <p>PS: 630</p>
+                <p>CCM3 : 4.0</p>
+                <p>Year : 2024</p>
+                <p>KM: 3k</p>
+            </div>
+        </div>
+
+        <div class="car-card" id="audiA4AllroadOld">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.DZFsxUfbU5FnaCBPHir6ugHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Audi A4 Allroad B8">
+            <h3>Audi A4 Allroad B8</h3>
+            <p>Price: $18,000</p>
+            <button onclick="showDetails('a4allolddetails')">Details</button>
+                <div class="details" id="a4allolddetails" style="display: none;">
+                    <p>PS: 177</p>
+                    <p>CCM3 : 2.0</p>
+                    <p>Year : 2014</p>
+                    <p>KM: 165k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiQ5Old">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.36snGzs9UppsWGxDeu_lHwAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Audi Q5 2016">
+            <h3>Audi Q5 2.0 TDI</h3>
+            <p>Price: $22,000</p>
+            <button onclick="showDetails('q5olddetails')">Details</button>
+                <div class="details" id="q5olddetails" style="display: none;">
+                    <p>PS: 190</p>
+                    <p>CCM3 : 2.0</p>
+                    <p>Year : 2016</p>
+                    <p>KM: 140k</p>
+                </div>
+        </div>
+
+        <div class="car-card" id="audiA6C7">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.5PeOLRP2ChQLmYtSVTtxxQHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Audi A6 C7">
+            <h3>Audi A6 C7 3.0 TDI</h3>
+            <p>Price: $24,000</p>
+            <button onclick="showDetails('a6c7details')">Details</button>
+                <div class="details" id="a6c7details" style="display: none;">
+                    <p>PS: 245</p>
+                    <p>CCM3 : 3.0</p>
+                    <p>Year : 2015</p>
+                    <p>KM: 180k</p>
+                </div>
+        </div>
+                
+
+            </div>
+            </div>
+            </section>
+
+
+            <script src="Car.js"></script>
+            </body>
+            </html>

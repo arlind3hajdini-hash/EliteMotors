@@ -1,0 +1,452 @@
+    <!DOCTYPE html>
+
+
+   <html lang="en">
+
+  
+    <head>
+
+        <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="Car.css">
+        <title>Mercedes Car Showcase</title>
+    </head>
+
+ <header>
+        <nav class="navbar">
+            <h1 class="logo">Elite Motors | Mercedes Collection</h1>
+            <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Audi.html">Audi</a></li>
+            <li><a href="BMW.html">BMW</a></li>
+            <li><a href="Volkswagen.html">Volkswagen</a></li>
+            <li><a href="index.html#about">About</a></li>
+        </ul>
+    </header>
+     <section class="mercedesmain">
+        <div class="mercedescontent">
+            <h2>Mercedes-Benz: Luxury & Power</h2>
+            <p>
+               From the elegance of the city streets to the raw intensity of the racetrack.
+            </p>
+            <button id="exploreBtn">Go To Cars</button>
+        </div>
+    </section>
+    <body>
+
+        <section class="cars" id="cars">
+
+            <header class="modeli">
+                <h2>Mercedes-Benz A, B, C-Class & CLA Models</h2>
+            </header>
+        <div class="car-container">
+            <div class="car-card" id="mercAClass">
+            <img src="https://i.ytimg.com/vi/JqY-jpzHA4M/maxresdefault.jpg" alt="Mercedes A-Class">
+            <h3>Mercedes-Benz A200 AMG</h3>
+            <p>Price: $36,000</p>
+            <button onclick="showDetails('ma200details')">Details</button>
+                <div class="details" id="ma200details" style="display: none;">
+                    <p>PS: 163</p>
+                    <p>CCM3 : 1.3</p>
+                    <p>Year : 2022</p>
+                    <p>KM: 24k</p>
+                </div>
+            </div>
+
+            <div class="car-card" id="mercA45">
+                <img src="https://images.pistonheads.com/nimg/47442/blobid2.jpg" alt="Mercedes A45 AMG">
+                <h3>Mercedes-AMG A45 S</h3>
+                <p>Price: $68,000</p>
+                <button onclick="showDetails('ma45details')">Details</button>
+                    <div class="details" id="ma45details" style="display: none;">
+                        <p>PS: 421</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 11k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercBClass">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.6loJQ7Og14hcKGeZZKV17wHaE6?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Mercedes B-Class">
+                <h3>Mercedes-Benz B200d</h3>
+                <p>Price: $34,000</p>
+                <button onclick="showDetails('mb200details')">Details</button>
+                    <div class="details" id="mb200details" style="display: none;">
+                        <p>PS: 150</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2021</p>
+                        <p>KM: 45k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercCSedan">
+                <img src="https://auto-drive.pt/wp-content/uploads/2018/10/ANP9188.jpg" alt="Mercedes C-Class">
+                <h3>Mercedes-Benz C220d Sedan</h3>
+                <p>Price: $48,000</p>
+                <button onclick="showDetails('mc220details')">Details</button>
+                    <div class="details" id="mc220details" style="display: none;">
+                        <p>PS: 200</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 18k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercCEstate">
+                <img src="https://media.autoweek.nl/m/xd8yxw6bl4ek.jpg" alt="Mercedes C-Class Estate">
+                <h3>Mercedes-Benz C300e Estate</h3>
+                <p>Price: $52,000</p>
+                <button onclick="showDetails('mc300edetails')">Details</button>
+                    <div class="details" id="mc300edetails" style="display: none;">
+                        <p>PS: 313</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 30k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercC43">
+                <img src="https://dp-prod.s3.us-east-2.amazonaws.com/img/tmp/products/38/38$1683320709215-large.jpg" alt="Mercedes C43 AMG">
+                <h3>Mercedes-AMG C43 Coupe</h3>
+                <p>Price: $59,000</p>
+                <button onclick="showDetails('mc43details')">Details</button>
+                    <div class="details" id="mc43details" style="display: none;">
+                        <p>PS: 390</p>
+                        <p>CCM3 : 3.0</p>
+                        <p>Year : 2021</p>
+                        <p>KM: 38k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercC63">
+                <img src="https://cdn.motor1.com/images/mgl/0eJRB9/s3/2024-mercedes-amg-c63-s-e-performance-exterior.jpg" alt="Mercedes C63 AMG">
+                <h3>Mercedes-AMG C63 S</h3>
+                <p>Price: $94,000</p>
+                <button onclick="showDetails('mc63details')">Details</button>
+                    <div class="details" id="mc63details" style="display: none;">
+                        <p>PS: 680</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2024</p>
+                        <p>KM: 5k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercCLA">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.S9EXpYLjP6ZjD74qtAaQIgHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Mercedes CLA">
+                <h3>Mercedes-Benz CLA 220 AMG</h3>
+                <p>Price: $42,000</p>
+                <button onclick="showDetails('mcladetails')">Details</button>
+                    <div class="details" id="mcladetails" style="display: none;">
+                        <p>PS: 190</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 27k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercCLA35">
+                <img src="https://car-images.bauersecure.com/wp-images/159771/083_mercedes-amg_cla_facelift.jpg" alt="Mercedes CLA 35">
+                <h3>Mercedes-AMG CLA 35 SB</h3>
+                <p>Price: $54,000</p>
+                <button onclick="showDetails('mcla35details')">Details</button>
+                    <div class="details" id="mcla35details" style="display: none;">
+                        <p>PS: 306</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 14k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercCLE">
+                <img src="https://hips.hearstapps.com/hmg-prod/images/2024-mercedes-benz-cle-450-410-66798edf6bbfe.jpg?crop=0.693xw:0.518xh;0.112xw,0.411xh&resize=1200:*" alt="Mercedes CLE">
+                <h3>Mercedes-Benz CLE 300 4MATIC</h3>
+                <p>Price: $65,000</p>
+                <button onclick="showDetails('mcledetails')">Details</button>
+                    <div class="details" id="mcledetails" style="display: none;">
+                        <p>PS: 258</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2024</p>
+                        <p>KM: 3k</p>
+                    </div>
+            </div>
+            </div>
+
+             <header class="modeli">
+                <h2>Mercedes-Benz E-Class, S-Class & CLS Models</h2>
+            </header>
+        <div class="car-container">
+            <div class="car-card" id="mercESedan">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.oFveCtimsgSL6vWHOhA1jwHaFW?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Mercedes E-Class">
+                <h3>Mercedes-Benz E220d Sedan</h3>
+                <p>Price: $63,000</p>
+                <button onclick="showDetails('me220details')">Details</button>
+                    <div class="details" id="me220details" style="display: none;">
+                        <p>PS: 197</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2024</p>
+                        <p>KM: 8k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercECoupe">
+                <img src="https://www.autoscout24.de/cms-content-assets/70Xy8dBJa60tnMDnP1lydZ-46a389e1a3b2f39efd36c68ec2e69578-Mercedes-Benz_E_400d_4Matic_Coup___Back_3-768.jpg" alt="Mercedes E Coupe">
+                <h3>Mercedes-Benz E400d Coupe</h3>
+                <p>Price: $58,000</p>
+                <button onclick="showDetails('me400details')">Details</button>
+                    <div class="details" id="me400details" style="display: none;">
+                        <p>PS: 330</p>
+                        <p>CCM3 : 3.0</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 35k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercE63">
+                <img src="https://th.bing.com/th/id/R.59f06571ff59cb148b6e72be193672cb?rik=5hwsIJD76RwEJw&riu=http%3a%2f%2fauto123channel.com%2fwp-content%2fuploads%2f2023%2f04%2fAMG-E63-1-of-2.jpg&ehk=GSIzPotc3BdtV3zFf%2flTzqr31zjn7Y3NOCImO9a%2bS%2bU%3d&risl=&pid=ImgRaw&r=0" alt="Mercedes E63 AMG">
+                <h3>Mercedes-AMG E63 S V8</h3>
+                <p>Price: $115,000</p>
+                <button onclick="showDetails('me63details')">Details</button>
+                    <div class="details" id="me63details" style="display: none;">
+                        <p>PS: 612</p>
+                        <p>CCM3 : 4.4</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 16k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercCLS">
+                <img src="https://www.njuskalo.hr/image-w920x690/auti/mercedes-benz-cls-klasa-400d-4matic-amg-line-slika-206448186.jpg" alt="Mercedes CLS">
+                <h3>Mercedes-Benz CLS 400d</h3>
+                <p>Price: $69,000</p>
+                <button onclick="showDetails('mcls400details')">Details</button>
+                    <div class="details" id="mcls400details" style="display: none;">
+                        <p>PS: 330</p>
+                        <p>CCM3 : 3.0</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 42k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercCLS53">
+                <img src="https://s1.cdn.autoevolution.com/images/gallery/mercedes-amg-cls-53-amg-2021-7083_21.jpg" alt="Mercedes CLS 53">
+                <h3>Mercedes-AMG CLS 53</h3>
+                <p>Price: $84,000</p>
+                <button onclick="showDetails('mcls53details')">Details</button>
+                    <div class="details" id="mcls53details" style="display: none;">
+                        <p>PS: 435</p>
+                        <p>CCM3 : 3.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 20k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercSClass">
+                <img src="https://i.ytimg.com/vi/pJI4aSWeujE/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgYShYMA8=&rs=AOn4CLCawwNXUKICC5l_n-15jZwjgR5DWA" alt="Mercedes S-Class">
+                <h3>Mercedes-Benz S400d Long</h3>
+                <p>Price: $110,000</p>
+                <button onclick="showDetails('ms400details')">Details</button>
+                    <div class="details" id="ms400details" style="display: none;">
+                        <p>PS: 330</p>
+                        <p>CCM3 : 3.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 25k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercS580e">
+                <img src="https://www.autoandroad.com/wp-content/uploads/2024/04/IMG_2919-1024x683.jpg" alt="Mercedes S580e">
+                <h3>Mercedes-Benz S580e</h3>
+                <p>Price: $125,000</p>
+                <button onclick="showDetails('ms580edetails')">Details</button>
+                    <div class="details" id="ms580edetails" style="display: none;">
+                        <p>PS: 510</p>
+                        <p>CCM3 : 3.0</p>
+                        <p>Year : 2024</p>
+                        <p>KM: 9k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercS63">
+                <img src="https://www.motortrend.com/uploads/2023/06/002-2024-Mercedes-AMG-S63-front-three-quarters.jpg?w=640&width=640&q=75&format=webp" alt="Mercedes S63 AMG">
+                <h3>Mercedes-AMG S63 V8</h3>
+                <p>Price: $185,000</p>
+                <button onclick="showDetails('ms63details')">Details</button>
+                    <div class="details" id="ms63details" style="display: none;">
+                        <p>PS: 802</p>
+                        <p>CCM3 : 4.0</p>
+                        <p>Year : 2024</p>
+                        <p>KM: 3k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercMaybach">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.u8Cbbm-MNBmrb17-MzbLnAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Mercedes Maybach">
+                <h3>Mercedes-Maybach S580</h3>
+                <p>Price: $210,000</p>
+                <button onclick="showDetails('mmaybachdetails')">Details</button>
+                    <div class="details" id="mmaybachdetails" style="display: none;">
+                        <p>PS: 503</p>
+                        <p>CCM3 : 4.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 7k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercMaybachV12">
+                <img src="https://i.ytimg.com/vi/lCsphLfPxcY/maxresdefault.jpg" alt="Mercedes Maybach V12">
+                <h3>Mercedes-Maybach V12</h3>
+                <p>Price: $260,000</p>
+                <button onclick="showDetails('mmaybachv12details')">Details</button>
+                    <div class="details" id="mmaybachv12details" style="display: none;">
+                        <p>PS: 612</p>
+                        <p>CCM3 : 6.0</p>
+                        <p>Year : 2024</p>
+                        <p>KM: 1k</p>
+                    </div>
+            </div>
+        </div>
+
+         <header class="modeli">
+                <h2>Mercedes-Benz SUVs & G-Class</h2>
+            </header>
+
+
+        <div class="car-container">
+            <div class="car-card" id="mercGLA">
+                <img src="https://th.bing.com/th/id/R.10e7646bcda0f18eed42e5b3bafbc196?rik=ALIn%2f0koSULmNQ&pid=ImgRaw&r=0" alt="Mercedes GLA SUV">
+                <h3>Mercedes-Benz GLA 200d</h3>
+                <p>Price: $39,500</p>
+                <button onclick="showDetails('mgla200details')">Details</button>
+                    <div class="details" id="mgla200details" style="display: none;">
+                        <p>PS: 150</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 33k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercGLB">
+                <img src="https://images0.autocasion.com/unsafe/820x461/unoauto/02/2015/91ae7f0384ba972737f0ea2eaccdb792ac1b26da.jpeg" alt="Mercedes GLB">
+                <h3>Mercedes-Benz GLB 220d</h3>
+                <p>Price: $44,000</p>
+                <button onclick="showDetails('mglb220details')">Details</button>
+                    <div class="details" id="mglb220details" style="display: none;">
+                        <p>PS: 190</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 19k</p>
+                    </div>
+                </div>
+
+            <div class="car-card" id="mercGLC">
+                <img src="https://img.autotrader.co.za/24574863" alt="Mercedes GLC">
+                <h3>Mercedes-Benz GLC 300d</h3>
+                <p>Price: $61,000</p>
+                <button onclick="showDetails('mglc300details')">Details</button>
+                    <div class="details" id="mglc300details" style="display: none;">
+                        <p>PS: 269</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 15k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercGLCCoupe">
+                <img src="https://wallpaper.caricos.com/2024-Mercedes-Benz-GLC-Coupe-AMG-Line-(Color-Graphite-Grey)---Side-3866671-2560x1440.jpg" alt="Mercedes GLC Coupe">
+                <h3>Mercedes-Benz GLC 220d Coupe</h3>
+                <p>Price: $64,000</p>
+                <button onclick="showDetails('mglcc220details')">Details</button>
+                    <div class="details" id="mglcc220details" style="display: none;">
+                        <p>PS: 197</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2024</p>
+                        <p>KM: 6k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercGLE">
+                <img src="https://di-uploads-pod1.dealerinspire.com/mercedesbenzofcherryhill/uploads/2022/08/2022-GLE-SUV-CHERRY-HILL.png" alt="Mercedes GLE">
+                <h3>Mercedes-Benz GLE 350d</h3>
+                <p>Price: $76,000</p>
+                <button onclick="showDetails('mgle350details')">Details</button>
+                    <div class="details" id="mgle350details" style="display: none;">
+                        <p>PS: 272</p>
+                        <p>CCM3 : 3.0</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 48k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercGLECoupe">
+                <img src="https://www.motortrend.com/uploads/2023/01/2023-Mercedes-Benz-AMG-GLE-53-Coupe-22.jpg" alt="Mercedes GLE Coupe">
+                <h3>Mercedes-Benz GLE 400d Coupe</h3>
+                <p>Price: $84,000</p>
+                <button onclick="showDetails('mgle400details')">Details</button>
+                    <div class="details" id="mgle400details" style="display: none;">
+                        <p>PS: 330</p>
+                        <p>CCM3 : 3.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 22k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercGLE63">
+                <img src="https://cdn-ds.com/stock/2023-Mercedes-Benz-GLE-AMGandreg-63-S-SUV-Scottsdale-AZ/seo/ECL8728-4JGFB8KB4PA897843/sz_118364/374872eee50f9884e85b61931cfc3137.jpg" alt="Mercedes GLE 63 AMG">
+                <h3>Mercedes-AMG GLE 63 S</h3>
+                <p>Price: $132,000</p>
+                <button onclick="showDetails('mgle63details')">Details</button>
+                    <div class="details" id="mgle63details" style="display: none;">
+                        <p>PS: 612</p>
+                        <p>CCM3 : 4.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 14k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercGLS">
+                <img src="https://www.chasingcars.com.au/wp-content/uploads/2023/07/Mercedes-Benz-GLS-450-2023-18.jpg" alt="Mercedes GLS">
+                <h3>Mercedes-Benz GLS 450d</h3>
+                <p>Price: $105,000</p>
+                <button onclick="showDetails('mgls450details')">Details</button>
+                    <div class="details" id="mgls450details" style="display: none;">
+                        <p>PS: 367</p>
+                        <p>CCM3 : 3.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 18k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercG400">
+                <img src="https://www.motortrend.com/uploads/2022/05/2022-Mercedes-Benz-G-400-d-39.jpg?w=768&width=768&q=75&format=webp" alt="Mercedes G-Class">
+                <h3>Mercedes-Benz G400d</h3>
+                <p>Price: $145,000</p>
+                <button onclick="showDetails('mg400details')">Details</button>
+                    <div class="details" id="mg400details" style="display: none;">
+                        <p>PS: 330</p>
+                        <p>CCM3 : 3.0</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 29k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="mercG63">
+                <img src="https://hips.hearstapps.com/hmg-prod/images/2024-mercedes-amg-g63-101-654a930d3828f.jpg?crop=0.793xw:0.670xh;0.134xw,0.220xh&resize=1200:*" alt="Mercedes G63 AMG">
+                <h3>Mercedes-AMG G63 V8</h3>
+                <p>Price: $198,000</p>
+                <button onclick="showDetails('mg63details')">Details</button>
+                    <div class="details" id="mg63details" style="display: none;">
+                        <p>PS: 585</p>
+                        <p>CCM3 : 4.0</p>
+                        <p>Year : 2024</p>
+                        <p>KM: 4k</p>
+                    </div>
+            </div>
+
+        </div>
+
+
+
+        <script src="Car.js"></script>
+
+        </section>
+    </body>

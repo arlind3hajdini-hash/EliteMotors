@@ -1,0 +1,305 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: black;
+}
+
+.logo {
+    color: red;
+    font-size: 32px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: red;
+}
+
+
+.hero {
+    height: 90vh;
+    background: url('https://images.unsplash.com/photo-1494905998402-395d579af36f?q=80&w=1400&auto=format&fit=crop')
+    center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero nav {
+   position: fixed;
+   align-self :self-start;
+}
+
+.hero-content {
+    background: rgba(0,0,0,0.6);
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.hero h2 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.audimain{
+    height: 90vh;
+    background: url('audi.jpg')
+    center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.audicontent {
+    background: rgba(0,0,0,0.6);
+    padding: 40px;
+    border-radius: 15px;
+}
+.audimain h2{
+    font-size: 60px;
+    margin-bottom: 20;
+}
+
+.audimain p {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.bmwmain{
+    height: 90vh;
+    background: url('bmw.jpg')
+    center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.bmwcontent {
+    background: rgba(0,0,0,0.6);
+    padding: 40px;
+    border-radius: 15px;
+}
+.bmwmain h2{
+    font-size: 60px;
+    margin-bottom: 20;
+}
+
+.bmwmain p {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.mercedesmain{
+    height: 90vh;
+    background: url('mercedes2.jpg')
+    center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.mercedescontent {
+    background: rgba(0,0,0,0.6);
+    padding: 40px;
+    border-radius: 15px;
+}
+.mercedesmain h2{
+    font-size: 60px;
+    margin-bottom: 20;
+}
+
+.mercedesmain p {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.vwmain{
+    height: 90vh;
+    background: url('vw.jpg')
+    center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.vwcontent {
+    background: rgba(0,0,0,0.6);
+    padding: 40px;
+    border-radius: 15px;
+}
+.vwmain h2{
+    font-size: 60px;
+    margin-bottom: 20;
+}
+
+.vwmain p {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 12px 100px;
+    border: none;
+    background: red;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: darkred;
+}
+
+
+.modeli{
+    background-color: #222;
+    text-align:center;
+    
+}
+
+.modeli h2{
+    padding: 10px;
+    box-shadow: #f80f0f;
+}
+
+.cars {
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.cars h2 {
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+.car-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.car-card {
+    background: #222;
+    border-radius: 15px;
+    overflow: hidden;
+    width: 250px;
+    transition: 0.3s;
+    margin: 20px;
+    justify-content: space-between;
+    height: 50%;
+}
+
+
+
+.car-card:hover {
+    transform: scale(1.05);
+}
+
+.car-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.car-card h3 {
+    margin: 15px 0;
+}
+
+.car-card p {
+    margin-bottom: 20px;
+}
+
+
+.about {
+    padding: 80px 50px;
+    text-align: center;
+    background: #1a1a1a;
+    margin-top: 30px;
+}
+
+.about h2 {
+    margin-bottom: 20px;
+    font-size: 40px;
+}
+
+
+
+
+.contact {
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.contact h2 {
+    margin-bottom: 20px;
+    font-size: 40px;
+}
+
+#contactInfo {
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+
+footer {
+    background: black;
+    padding: 20px;
+    text-align: center;
+}
+.details{
+    display: flex;
+    background: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    justify-content: center;
+}
+
+.details p{
+    margin: 10px 0;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}

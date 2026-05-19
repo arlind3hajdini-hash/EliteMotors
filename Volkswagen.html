@@ -1,0 +1,667 @@
+         <!DOCTYPE html>
+
+
+   <html lang="en">
+
+  
+    <head>
+
+        <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Volkswagen Car Showcase</title>
+        <link rel="stylesheet" href="Car.css">
+    </head>
+
+     <header>
+        <nav class="navbar">
+            <h1 class="logo">Elite Motors | Volkswagen Collection</h1>
+             <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Audi.html">Audi</a></li>
+            <li><a href="BMW.html">BMW</a></li>
+            <li><a href="Mercedes.html">Mercedes</a></li>
+            <li><a href="index.html#about">About</a></li>
+        </ul>
+    </header>
+
+     <section class="vwmain">
+        <div class="vwcontent">
+            <h2>Volkswagen: Pure Innovation</h2>
+            <p>
+                Experience the perfect fusion of efficiency, cutting-edge technology, and everyday reliability.
+            </p>
+
+            <button id="exploreBtn">Go To Cars</button>
+        </div>
+    </section>
+
+    <body>  
+
+    <section class="cars" id="cars">
+
+        <header class="modeli">
+                <h2>Volkswagen Hatchback & Sedan Models</h2>
+            </header>
+
+        <div class="car-container">
+            <div class="car-card" id="vwPoloRLine">
+                <img src="https://th.bing.com/th/id/R.fd372f80b08245a3b0b5db6b94968a2f?rik=wqyTCJ7C6CIbwg&pid=ImgRaw&r=0" alt="VW Polo">
+                <h3>Volkswagen Polo R-Line</h3>
+                <p>Price: $24,500</p>
+                <button onclick="showDetails('vwpolorlinedetails')">Details</button>
+                    <div class="details" id="vwpolorlinedetails" style="display: none;">
+                        <p>PS: 110</p>
+                        <p>CCM3 : 1.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 15k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="vwPoloGTI">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.NIatCnH6Qc-iUxGeY5_XdwHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="VW Polo GTI">
+                <h3>Volkswagen Polo GTI</h3>
+                <p>Price: $31,000</p>
+                <button onclick="showDetails('vwpologtidetails')">Details</button>
+                    <div class="details" id="vwpologtidetails" style="display: none;">
+                        <p>PS: 207</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2024</p>
+                        <p>KM: 6k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="vwGolf8TDI">
+                <img src="https://www.largus.fr/images/images/volkswagen-golf-8-tdi-essai-2020-20.jpg" alt="VW Golf 8">
+                <h3>Volkswagen Golf 8 TDI</h3>
+                <p>Price: $28,000</p>
+                <button onclick="showDetails('vwgolf8tdidetails')">Details</button>
+                    <div class="details" id="vwgolf8tdidetails" style="display: none;">
+                        <p>PS: 150</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 38k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="vwGolf8GTD">
+                <img src="https://www.vau-max.de/thumbs/img/News/00/96/00/p/p_full/2023er-vw-golf-8-gtd-im-fahrbericht-der-dauerrenner-9600.jpg" alt="VW Golf 8 GTD">
+                <h3>Volkswagen Golf 8 GTD</h3>
+                <p>Price: $38,500</p>
+                <button onclick="showDetails('vwgtddetails')">Details</button>
+                    <div class="details" id="vwgtddetails" style="display: none;">
+                        <p>PS: 200</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 22k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="vwGolf8GTI">
+                <img src="https://paultan.org/image/2023/04/2023-Volkswagen-MK-8-Golf-GTI-Malaysia_Ext-1.jpg" alt="VW Golf 8 GTI">
+                <h3>Volkswagen Golf 8 GTI</h3>
+                <p>Price: $41,000</p>
+                <button onclick="showDetails('vwgtidetails')">Details</button>
+                    <div class="details" id="vwgtidetails" style="display: none;">
+                        <p>PS: 245</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 14k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="vwGolf8R">
+                <img src="https://www.auto-mag.fr/wp-content/uploads/2024/06/volkswagen-golf-8-r-2024_02.jpg" alt="VW Golf 8 R">
+                <h3>Volkswagen Golf 8 R</h3>
+                <p>Price: $52,000</p>
+                <button onclick="showDetails('vwg8rdetails')">Details</button>
+                    <div class="details" id="vwg8rdetails" style="display: none;">
+                        <p>PS: 320</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2024</p>
+                        <p>KM: 9k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="vwGolf8GTE">
+                <img src="https://uploads.vw-mms.de/system/production/images/vwn/080/883/images/4ad4ab2557c9244b4ab706aa55715e2ad54d9b45/DB2024AU00139_web_1600.jpg?1706001720" alt="VW Golf 8 GTE">
+                <h3>Volkswagen Golf 8 GTE</h3>
+                <p>Price: $39,000</p>
+                <button onclick="showDetails('vwg8gtedetails')">Details</button>
+                    <div class="details" id="vwg8gtedetails" style="display: none;">
+                        <p>PS: 245</p>
+                        <p>CCM3 : 1.4</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 27k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="vwJetta">
+                <img src="https://th.bing.com/th/id/R.6adabdde0cc28dca71a2c4c02a0c7245?rik=x5YsX%2bDqNVPDtw&pid=ImgRaw&r=0" alt="VW Jetta">
+                <h3>Volkswagen Jetta TSI</h3>
+                <p>Price: $23,000</p>
+                <button onclick="showDetails('vwjettadetails')">Details</button>
+                    <div class="details" id="vwjettadetails" style="display: none;">
+                        <p>PS: 150</p>
+                        <p>CCM3 : 1.5</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 41k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="vwJettaGLI">
+                <img src="https://www.thetorquereport.com/wp-content/gallery/2023-vw-jetta-gli-review/cache/2023-VW-Jetta-GLI-Review-003.jpeg-nggid0520534-ngg0dyn-1580x821x100-00f0w010c010r110f110r010t010.jpeg" alt="VW Jetta GLI">
+                <h3>Volkswagen Jetta GLI</h3>
+                <p>Price: $34,000</p>
+                <button onclick="showDetails('vwjettaglidetails')">Details</button>
+                    <div class="details" id="vwjettaglidetails" style="display: none;">
+                        <p>PS: 231</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 12k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="vwPassat">
+                <img src="https://th.bing.com/th/id/R.27c93b58967687c66106f03d1a3ba50d?rik=u6yFXskK7F2xfw&pid=ImgRaw&r=0" alt="VW Passat">
+                <h3>Volkswagen Passat B8</h3>
+                <p>Price: $29,900</p>
+                <button onclick="showDetails('vwpassatdetails')">Details</button>
+                    <div class="details" id="vwpassatdetails" style="display: none;">
+                        <p>PS: 150</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2021</p>
+                        <p>KM: 65k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="vwPassatVariant">
+                <img src="https://www.netcarshow.com/Volkswagen-Passat_Variant-2024-Rear_Three-Quarter.a1e30748.jpg" alt="VW Passat Variant">
+                <h3>Volkswagen Passat Variant</h3>
+                <p>Price: $44,000</p>
+                <button onclick="showDetails('vwpassatvdetails')">Details</button>
+                    <div class="details" id="vwpassatvdetails" style="display: none;">
+                        <p>PS: 193</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2024</p>
+                        <p>KM: 4k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="vwArteon">
+                <img src="https://cdn.jdpower.com/JDP_2022%20Volkswagen%20Arteon%20SEL%20R-Line%20Moonstone%20Gray%20Black%20Wheels%20Front%20View.jpg" alt="VW Arteon">
+                <h3>Volkswagen Arteon R-Line</h3>
+                <p>Price: $42,500</p>
+                <button onclick="showDetails('vwarteondetails')">Details</button>
+                    <div class="details" id="vwarteondetails" style="display: none;">
+                        <p>PS: 200</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 34k</p>
+                    </div>
+            </div>
+        </div>
+
+            <header class="modeli">
+                <h2>Volkswagen SUV Section (T-Cross, T-Roc, Tiguan & Touareg)</h2>
+            </header>
+
+        <div class="car-container">
+            <div class="car-card" id="vwTCross">
+                <img src="https://images.carexpert.com.au/resize/3000/-/app/uploads/2022/07/2022-Volkswagen-T-Cross-85TSI-Style-with-R-Line-Package-HERO.jpg" alt="VW T-Cross">
+                <h3>Volkswagen T-Cross TSI</h3>
+                <p>Price: $22,000</p>
+                <button onclick="showDetails('vwtcrossdetails')">Details</button>
+                    <div class="details" id="vwtcrossdetails" style="display: none;">
+                        <p>PS: 115</p>
+                        <p>CCM3 : 1.0</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 28k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="vwTaigo">
+                <img src="https://th.bing.com/th/id/R.eeb25461b54dc549c162d38d9fdfe1b2?rik=6ajvApM3diTv7w&pid=ImgRaw&r=0" alt="VW Taigo">
+                <h3>Volkswagen Taigo R-Line</h3>
+                <p>Price: $26,000</p>
+                <button onclick="showDetails('vwtaigodetails')">Details</button>
+                    <div class="details" id="vwtaigodetails" style="display: none;">
+                        <p>PS: 150</p>
+                        <p>CCM3 : 1.5</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 12k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="vwTRoc">
+                <img src="https://paultan.org/image/2021/11/2022-Volkswagen-T-Roc-facelift-Style-2.jpg" alt="VW T-Roc">
+                <h3>Volkswagen T-Roc Style</h3>
+                <p>Price: $27,500</p>
+                <button onclick="showDetails('vwtrocdetails')">Details</button>
+                    <div class="details" id="vwtrocdetails" style="display: none;">
+                        <p>PS: 150</p>
+                        <p>CCM3 : 1.5</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 30k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="vwTRocR">
+                <img src="https://images.carexpert.com.au/resize/3000/-/app/uploads/2022/09/2023-Volkswagen-T-Roc-R-022.jpg" alt="VW T-Roc R">
+                <h3>Volkswagen T-Roc R 4MOTION</h3>
+                <p>Price: $46,000</p>
+                <button onclick="showDetails('vwtrocrdetails')">Details</button>
+                    <div class="details" id="vwtrocrdetails" style="display: none;">
+                        <p>PS: 300</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 17k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="vwTiguanAllspace">
+                <img src="https://media.drive.com.au/obj/tx_q:50,rs:auto:1920:1080:1/driveau/upload/cms/uploads/toj3kawkgvozaw1f8fck" alt="VW Tiguan Allspace">
+                <h3>VW Tiguan Allspace (7 Sete)</h3>
+                <p>Price: $36,000</p>
+                <button onclick="showDetails('vwtiguanadetails')">Details</button>
+                    <div class="details" id="vwtiguanadetails" style="display: none;">
+                        <p>PS: 200</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 45k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="vwTiguan2024">
+                <img src="https://i.pinimg.com/736x/9e/57/c6/9e57c677d09ed0a21b3765bbd1481b73.jpg" alt="VW Tiguan 2024">
+                <h3>Volkswagen Tiguan Elegance</h3>
+                <p>Price: $48,500</p>
+                <button onclick="showDetails('vwtiguan24details')">Details</button>
+                    <div class="details" id="vwtiguan24details" style="display: none;">
+                        <p>PS: 150</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2024</p>
+                        <p>KM: 3k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="vwTiguanR">
+                <img src="https://images.carexpert.com.au/resize/3000/-/app/uploads/2023/03/2023-Volkswagen-Tiguan-R-Grid-04.jpg" alt="VW Tiguan R">
+                <h3>Volkswagen Tiguan R</h3>
+                <p>Price: $54,000</p>
+                <button onclick="showDetails('vwtiguanrdetails')">Details</button>
+                    <div class="details" id="vwtiguanrdetails" style="display: none;">
+                        <p>PS: 320</p>
+                        <p>CCM3 : 2.0</p>
+                        <p>Year : 2023</p>
+                        <p>KM: 19k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="vwTouareg">
+                <img src="https://assets-eu-01.kc-usercontent.com/3b3d460e-c5ae-0195-6b86-3ac7fb9d52db/174c51fc-505d-41ea-a279-9fc42a601d97/Volkswagen%20Touareg%20(4).jpg" alt="VW Touareg">
+                <h3>Volkswagen Touareg V6</h3>
+                <p>Price: $62,000</p>
+                <button onclick="showDetails('vwtouaregdetails')">Details</button>
+                    <div class="details" id="vwtouaregdetails" style="display: none;">
+                        <p>PS: 286</p>
+                        <p>CCM3 : 3.0</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 52k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="vwTouaregR">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.lNvpEd5dgHftYk-vRYQTkgHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="VW Touareg R">
+                <h3>Volkswagen Touareg R eHybrid</h3>
+                <p>Price: $89,000</p>
+                <button onclick="showDetails('vwtouaregrdetails')">Details</button>
+                    <div class="details" id="vwtouaregrdetails" style="display: none;">
+                        <p>PS: 462</p>
+                        <p>CCM3 : 3.0</p>
+                        <p>Year : 2024</p>
+                        <p>KM: 5k</p>
+                    </div>
+            </div>
+
+            <div class="car-card" id="vwAtlas">
+                <img src="https://roadtestreviews.com/wp-content/uploads/2022/06/Large-14710-2022Atlas-1050x675.jpg" alt="VW Atlas">
+                <h3>Volkswagen Atlas V6 SEL</h3>
+                <p>Price: $43,000</p>
+                <button onclick="showDetails('vwatlasdetails')">Details</button>
+                    <div class="details" id="vwatlasdetails" style="display: none;">
+                        <p>PS: 276</p>
+                        <p>CCM3 : 3.6</p>
+                        <p>Year : 2022</p>
+                        <p>KM: 31k</p>
+                    </div>
+            </div>
+        </div>
+
+             <header class="modeli">
+                <h2>Volkswagen ID. – Electric Mobility</h2>
+            </header>
+
+            <div class="car-container">
+                <div class="car-card" id="vwID3">
+                    <img src="https://womautomotive.co.uk/dealer/wp-content/uploads/2022/10/9-1-scaled.jpg" alt="VW ID.3">
+                    <h3>Volkswagen ID.3 Pro</h3>
+                    <p>Price: $33,500</p>
+                    <button onclick="showDetails('vwid3details')">Details</button>
+                        <div class="details" id="vwid3details" style="display: none;">
+                            <p>PS: 204</p>
+                            <p>CCM3 : Electric</p>
+                            <p>Year : 2022</p>
+                            <p>KM: 24k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vwID3GTX">
+                    <img src="https://ev-database.org/img/auto/Volkswagen_ID3_GTX_2024/Volkswagen_ID3_GTX_2024-01@2x.jpg" alt="VW ID.3 GTX">
+                    <h3>Volkswagen ID.3 GTX</h3>
+                    <p>Price: $44,000</p>
+                    <button onclick="showDetails('vwid3gtxdetails')">Details</button>
+                        <div class="details" id="vwid3gtxdetails" style="display: none;">
+                            <p>PS: 286</p>
+                            <p>CCM3 : Electric</p>
+                            <p>Year : 2024</p>
+                            <p>KM: 2k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vwID4">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.n3H02y_46GSZ4sLuw-X7CgHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="VW ID.4">
+                    <h3>Volkswagen ID.4 Pro</h3>
+                    <p>Price: $41,000</p>
+                    <button onclick="showDetails('vwid4details')">Details</button>
+                        <div class="details" id="vwid4details" style="display: none;">
+                            <p>PS: 204</p>
+                            <p>CCM3 : Electric</p>
+                            <p>Year : 2023</p>
+                            <p>KM: 18k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vwID4GTX">
+                    <img src="https://ev-database.org/img/auto/Volkswagen_ID4_GTX_2023/Volkswagen_ID4_GTX_2023-03@2x.jpg" alt="VW ID.4 GTX">
+                    <h3>Volkswagen ID.4 GTX</h3>
+                    <p>Price: $49,000</p>
+                    <button onclick="showDetails('vwid4gtxdetails')">Details</button>
+                        <div class="details" id="vwid4gtxdetails" style="display: none;">
+                            <p>PS: 299</p>
+                            <p>CCM3 : Electric</p>
+                            <p>Year : 2023</p>
+                            <p>KM: 11k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vwID5">
+                    <img src="https://static1.topspeedimages.com/wordpress/wp-content/uploads/jpg/202205/2022-volkswagen-id-5-8-3.jpg" alt="VW ID.5">
+                    <h3>Volkswagen ID.5 Style</h3>
+                    <p>Price: $44,500</p>
+                    <button onclick="showDetails('vwid5details')">Details</button>
+                        <div class="details" id="vwid5details" style="display: none;">
+                            <p>PS: 174</p>
+                            <p>CCM3 : Electric</p>
+                            <p>Year : 2022</p>
+                            <p>KM: 20k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vwID5GTX">
+                    <img src="https://www.chasingcars.com.au/wp-content/uploads/2023/10/Volkswagen-ID5-GTX-2023-21.jpg" alt="VW ID.5 GTX">
+                    <h3>Volkswagen ID.5 GTX</h3>
+                    <p>Price: $52,500</p>
+                    <button onclick="showDetails('vwid5gtxdetails')">Details</button>
+                        <div class="details" id="vwid5gtxdetails" style="display: none;">
+                            <p>PS: 299</p>
+                            <p>CCM3 : Electric</p>
+                            <p>Year : 2023</p>
+                            <p>KM: 14k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vwID6">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.XWC4CdEwvvJrzUddyc780QHaFc?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="VW ID.6">
+                    <h3>Volkswagen ID.6 Crozz</h3>
+                    <p>Price: $47,000</p>
+                    <button onclick="showDetails('vwid6details')">Details</button>
+                        <div class="details" id="vwid6details" style="display: none;">
+                            <p>PS: 204</p>
+                            <p>CCM3 : Electric</p>
+                            <p>Year : 2022</p>
+                            <p>KM: 29k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vwID7">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.V19jP5GFbGN6mz2zAocTUgHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="VW ID.7">
+                    <h3>Volkswagen ID.7 Pro</h3>
+                    <p>Price: $56,000</p>
+                    <button onclick="showDetails('vwid7details')">Details</button>
+                        <div class="details" id="vwid7details" style="display: none;">
+                            <p>PS: 286</p>
+                            <p>CCM3 : Electric</p>
+                            <p>Year : 2024</p>
+                            <p>KM: 3k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vwID7Tourer">
+                    <img src="https://cdn.motor1.com/images/mgl/0eNMg3/s1/vw-id.7-tourer-2024.jpg" alt="VW ID.7 Tourer">
+                    <h3>ID.7 Tourer (Karavan)</h3>
+                    <p>Price: $58,500</p>
+                    <button onclick="showDetails('vwid7tourerdetails')">Details</button>
+                        <div class="details" id="vwid7tourerdetails" style="display: none;">
+                            <p>PS: 286</p>
+                            <p>CCM3 : Electric</p>
+                            <p>Year : 2024</p>
+                            <p>KM: 1k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vwIDBuzz">
+                    <img src="https://uploads.vw-mms.de/system/production/images/vwn/074/790/images/96916cfe27e8f53b1a39a39d0132753b0c2f0fe3/DB2022AU00712_web_1600.jpg?1662460601" alt="VW ID. Buzz">
+                    <h3>Volkswagen ID. Buzz Pro</h3>
+                    <p>Price: $59,900</p>
+                    <button onclick="showDetails('vwbuzzdetails')">Details</button>
+                        <div class="details" id="vwbuzzdetails" style="display: none;">
+                            <p>PS: 204</p>
+                            <p>CCM3 : Electric</p>
+                            <p>Year : 2023</p>
+                            <p>KM: 10k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vwIDBuzzCargo">
+                    <img src="https://www.completevan.ie/van-reviews/images/volkswagen-id-buzz-cargo-2023/volkswagen-id-buzz-cargo-van-2023-006.jpg" alt="VW ID. Buzz Cargo">
+                    <h3>ID. Buzz Cargo</h3>
+                    <p>Price: $49,000</p>
+                    <button onclick="showDetails('vwbuzzcdetails')">Details</button>
+                        <div class="details" id="vwbuzzcdetails" style="display: none;">
+                            <p>PS: 204</p>
+                            <p>CCM3 : Electric</p>
+                            <p>Year : 2023</p>
+                            <p>KM: 18k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vweGolf">
+                    <img src="https://mediacloud.carbuyer.co.uk/image/private/s--pYy1ixxw--/v1579625610/carbuyer/2017/04/db2017au00888_large.jpg" alt="VW e-Golf">
+                    <h3>Volkswagen e-Golf</h3>
+                    <p>Price: $19,500</p>
+                    <button onclick="showDetails('vwegolfdetails')">Details</button>
+                        <div class="details" id="vwegolfdetails" style="display: none;">
+                            <p>PS: 136</p>
+                            <p>CCM3 : Electric</p>
+                            <p>Year : 2020</p>
+                            <p>KM: 55k</p>
+                        </div>
+                </div>
+            </div>
+
+            <header class="modeli">
+                <h2>Volkswagen Commercial & Family Vehicles</h2>
+            </header>
+
+            <div class="car-container">
+                <div class="car-card" id="vwArteonSB">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.4aQxN6lbKeTTz17gAIhPtAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="VW Arteon SB">
+                    <h3>Arteon Shooting Brake</h3>
+                    <p>Price: $59,000</p>
+                    <button onclick="showDetails('vwarbdetails')">Details</button>
+                        <div class="details" id="vwarbdetails" style="display: none;">
+                            <p>PS: 320</p>
+                            <p>CCM3 : 2.0</p>
+                            <p>Year : 2023</p>
+                            <p>KM: 16k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vwScirocco">
+                    <img src="https://th.bing.com/th/id/R.6fee1b7efe8ad37551c6eca1015ebc76?rik=NhUCvnLTfIJq%2bA&pid=ImgRaw&r=0" alt="VW Scirocco R">
+                    <h3>Volkswagen Scirocco R</h3>
+                    <p>Price: $21,500</p>
+                    <button onclick="showDetails('vwsciroccodetails')">Details</button>
+                        <div class="details" id="vwsciroccodetails" style="display: none;">
+                            <p>PS: 280</p>
+                            <p>CCM3 : 2.0</p>
+                            <p>Year : 2017</p>
+                            <p>KM: 92k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vwTouran">
+                    <img src="https://aaaautoeuimg.vshcdn.net/thumb/300157313_1024x768x100.jpg?11042" alt="VW Touran">
+                    <h3>Volkswagen Touran TDI</h3>
+                    <p>Price: $23,900</p>
+                    <button onclick="showDetails('vwtourandetails')">Details</button>
+                        <div class="details" id="vwtourandetails" style="display: none;">
+                            <p>PS: 150</p>
+                            <p>CCM3 : 2.0</p>
+                            <p>Year : 2021</p>
+                            <p>KM: 74k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vwSharan">
+                    <img src="https://i.pinimg.com/originals/d1/28/26/d12826c2c631cfdc464f7242b071d279.jpg" alt="VW Sharan">
+                    <h3>Volkswagen Sharan</h3>
+                    <p>Price: $26,500</p>
+                    <button onclick="showDetails('vwsharandetails')">Details</button>
+                        <div class="details" id="vwsharandetails" style="display: none;">
+                            <p>PS: 177</p>
+                            <p>CCM3 : 2.0</p>
+                            <p>Year : 2021</p>
+                            <p>KM: 68k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vwCaddy">
+                    <img src="https://th.bing.com/th/id/R.19a46c84799b1a18b22ef827eac34474?rik=2ahuwzQtS%2fjszQ&pid=ImgRaw&r=0" alt="VW Caddy">
+                    <h3>Volkswagen Caddy Life</h3>
+                    <p>Price: $28,000</p>
+                    <button onclick="showDetails('vwcaddydetails')">Details</button>
+                        <div class="details" id="vwcaddydetails" style="display: none;">
+                            <p>PS: 122</p>
+                            <p>CCM3 : 2.0</p>
+                            <p>Year : 2022</p>
+                            <p>KM: 39k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vwCaddyCargo">
+                    <img src="https://images.carexpert.com.au/resize/3000/-/app/uploads/2020/10/2021-volkswagen-caddy-cargo-LWB-1.jpg" alt="VW Caddy Cargo">
+                    <h3>Volkswagen Caddy Cargo</h3>
+                    <p>Price: $22,500</p>
+                    <button onclick="showDetails('vwcaddycargodetails')">Details</button>
+                        <div class="details" id="vwcaddycargodetails" style="display: none;">
+                            <p>PS: 102</p>
+                            <p>CCM3 : 2.0</p>
+                            <p>Year : 2021</p>
+                            <p>KM: 61k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vwMultivan">
+                    <img src="https://s1.cdn.autoevolution.com/images/news/gallery/driven-2023-volkswagen-multivan-t7-i-miss-you_18.jpg" alt="VW Multivan T7">
+                    <h3>Volkswagen Multivan T7</h3>
+                    <p>Price: $54,000</p>
+                    <button onclick="showDetails('vwmultivandetails')">Details</button>
+                        <div class="details" id="vwmultivandetails" style="display: none;">
+                            <p>PS: 218</p>
+                            <p>CCM3 : 1.4</p>
+                            <p>Year : 2023</p>
+                            <p>KM: 15k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vwTransporter">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.FwNjgZCxMy7zukPAN3h9KwHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="VW Transporter">
+                    <h3>VW Transporter T6.1</h3>
+                    <p>Price: $34,500</p>
+                    <button onclick="showDetails('vwtransdetails')">Details</button>
+                        <div class="details" id="vwtransdetails" style="display: none;">
+                            <p>PS: 150</p>
+                            <p>CCM3 : 2.0</p>
+                            <p>Year : 2022</p>
+                            <p>KM: 48k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vwCaravelle">
+                    <img src="https://images.carexpert.com.au/crop/1600/1067/app/uploads/2021/02/VW_T61_Multivan021.jpg" alt="VW Caravelle">
+                    <h3>Volkswagen Caravelle</h3>
+                    <p>Price: $41,000</p>
+                    <button onclick="showDetails('vwcaravelledetails')">Details</button>
+                        <div class="details" id="vwcaravelledetails" style="display: none;">
+                            <p>PS: 150</p>
+                            <p>CCM3 : 2.0</p>
+                            <p>Year : 2022</p>
+                            <p>KM: 35k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vwCalifornia">
+                    <img src="https://assets-eu-01.kc-usercontent.com/3b3d460e-c5ae-0195-6b86-3ac7fb9d52db/d5857e9c-8247-41d2-8f72-0b79f03c7378/Volkswagen%20California%20Coast%20(3).jpg?fm=jpg&auto=format" alt="VW California">
+                    <h3>VW California T6.1</h3>
+                    <p>Price: $69,000</p>
+                    <button onclick="showDetails('vwcalidetails')">Details</button>
+                        <div class="details" id="vwcalidetails" style="display: none;">
+                            <p>PS: 204</p>
+                            <p>CCM3 : 2.0</p>
+                            <p>Year : 2023</p>
+                            <p>KM: 21k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vwGrandCalifornia">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.IdxfkQ4K1GuSfs61l0L6NgHaE6?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="VW Grand California">
+                    <h3>VW Grand California</h3>
+                    <p>Price: $82,000</p>
+                    <button onclick="showDetails('vwgcalidetails')">Details</button>
+                        <div class="details" id="vwgcalidetails" style="display: none;">
+                            <p>PS: 177</p>
+                            <p>CCM3 : 2.0</p>
+                            <p>Year : 2022</p>
+                            <p>KM: 14k</p>
+                        </div>
+                </div>
+
+                <div class="car-card" id="vwAmarok">
+                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFBoXJvpWaug-etf6OoPxiEqg9FQmMMoNQtIou95X6KzD4yYVTjy89-ZlbKH6yeivOGD0rAObB4TjbxOy0qY-GO3V5ZH-QDhVq5syBg6-iMuVxpHrZIjX_WoZsDN8F1D53WZAabA6OE6cLJ87uviVdYjUYD2yfP0DCxw6ZsZU2r4GOK_iZNNZXhH6EGg/s2560/volkswagen-amarok-v6-panamericana-2024%20(9).jpg" alt="VW Amarok">
+                    <h3>Volkswagen Amarok V6</h3>
+                    <p>Price: $58,000</p>
+                    <button onclick="showDetails('vwamarokdetails')">Details</button>
+                        <div class="details" id="vwamarokdetails" style="display: none;">
+                            <p>PS: 240</p>
+                            <p>CCM3 : 3.0</p>
+                            <p>Year : 2024</p>
+                            <p>KM: 4k</p>
+                        </div>
+                </div>
+            </div>
+    </section>
+     
+    <script src="Car.js"></script>
+    </body>
+    </html>
